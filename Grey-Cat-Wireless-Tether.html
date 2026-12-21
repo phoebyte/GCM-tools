@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Grey Cat Media · Wireless tether</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171c;color:#eff3f2;font:15px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color-scheme:dark;--mint:#8be2c4;--mut:#b3c2ca;--line:#334249;--box:#1b272e;--warm:#ffc394}main{max-width:740px;margin:auto;padding:22px}header,.row,footer,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}small,.tag,h3{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.1px;color:var(--mint)}h1{font-size:clamp(23px,5vw,33px);letter-spacing:-1px;line-height:1.15;margin:12px 0 5px}h2{font-size:21px;letter-spacing:-.4px;margin:0}h3{margin:18px 0 6px}p{margin:6px 0 12px;color:var(--mut)}button,a,input,textarea{font:inherit}button,a{cursor:pointer;color:var(--mint)}button{font-weight:600;background:transparent;border:1px solid var(--line);border-radius:7px;padding:8px 12px;font-size:13px}button:hover,button:focus-visible{border-color:var(--mint)}button[aria-current=true],.next{background:var(--mint);border-color:var(--mint);color:#102820}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:18px 0}nav button{padding:10px 2px;color:#c6d4da}aside{border-left:3px solid var(--warm);padding:9px 13px;background:#2b2723;color:#ffdfc5;font-size:14px;margin:12px 0}label.step{display:flex;gap:11px;border-bottom:1px solid var(--line);padding:12px 1px;cursor:pointer}label:has(:checked) b{color:var(--mint)}input[type=checkbox]{width:19px;height:19px;flex:none;margin:2px 0;accent-color:var(--mint)}.hint{display:block;color:var(--mut);font-size:14px;margin-top:3px}b{font-weight:650}details{background:var(--box);border-radius:9px;padding:13px 14px;margin:8px 0}summary{cursor:pointer;font-weight:650}ol{padding-left:22px;margin-bottom:0}li{margin:8px 0;color:#d8e2e6}footer{margin:18px 0 10px}#saved{color:var(--mut);font-size:12px}.path{display:flex;background:var(--box);padding:15px 8px;border-radius:9px;align-items:center;justify-content:space-evenly;text-align:center;font-size:14px;font-weight:650;margin:14px 0}.path i{font:11px monospace;color:var(--mint)}.path i:after{content:'→';display:block;font-size:18px}.path span{display:block;font-size:11px;color:var(--mut);font-weight:400}progress{accent-color:var(--mint);width:100%;height:7px;display:block;margin:8px 0 4px}.form{display:grid;grid-template-columns:1fr 1fr;gap:8px}.form label{font-size:13px;color:var(--mut);min-width:0}input:not([type=checkbox]),textarea{display:block;width:100%;padding:9px;font-size:15px;background:var(--box);border:1px solid var(--line);border-radius:6px;margin-top:4px}textarea{resize:vertical;min-height:66px}.wide{grid-column:1/-1}.actions{justify-content:flex-start;margin:12px 0}.links a{display:block;margin:10px 0}.quiet{font-size:12px;color:var(--mut)}#ask{padding:12px;background:#352b22;border-radius:8px;margin:10px 0}.hidden,[hidden]{display:none!important}@media(max-width:480px){main{padding:13px}nav button{font-size:12px}body{font-size:14px}.path{font-size:12px}.path i{font-size:10px}small{letter-spacing:.5px}.hint{font-size:13px}header button{padding:6px 8px}}
+</style></head><body><main id="app">
+<header><small>Grey Cat Media &nbsp; / &nbsp; Captain</small><button id="float">Float window ↗</button></header>
+<h1>Wireless tether</h1><div class="hint">Canon EOS R5 Mark II &nbsp;·&nbsp; Mudi 7 &nbsp;·&nbsp; Capture One 16.8+</div>
+<nav id="tabs" aria-label="Guide"></nav><section id="body"></section>
+<div id="ask" hidden></div><footer id="foot"></footer><div id="saved" role="status"></div>
+<details class="links"><summary>Kit, storage &amp; references</summary>
+<p>Pack the R5 Mark II with current firmware, fast CFexpress card, spare batteries, Mudi 7 (GL-E5800 NA), router power, Ethernet cable, USB-C Ethernet adapter, MacBook and a known-good USB data tether.</p>
+<p>Keep this file in one place. Checks and notes use this browser’s local storage when available. Moving the file, switching browsers, private browsing or clearing site data can lose them. Export the test log after each run. The guide works offline. It does not connect to your equipment.</p>
+<a href="https://support.captureone.com/hc/en-us/articles/4409338902417-Canon-wireless-tethering-setup-guide" target="_blank" rel="noopener">Capture One · Canon pairing</a>
+<a href="https://support.captureone.com/hc/en-us/articles/35841313187357-2nd-Gen-Wireless-Tethering-for-Canon" target="_blank" rel="noopener">Capture One · Fast mode and RAW recovery</a>
+<a href="https://cam.start.canon/en/C017/manual/html/UG-06_Network_0070.html" target="_blank" rel="noopener">Canon · EOS R5 Mark II communication settings</a>
+<a href="https://docs.gl-inet.com/router/en/4/user_guide/gl-e5800/" target="_blank" rel="noopener">GL.iNet · Mudi 7 controls and band limits</a>
+<a href="https://www.gl-inet.com/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04" target="_blank" rel="noopener">GL.iNet · November 2026 GoodCloud incident</a>
+<a href="https://support.apple.com/guide/mac-help/mchla4f49138/mac" target="_blank" rel="noopener">Apple · Local Network access</a>
+</details></main>
+<script>
+const $=id=>app.querySelector('#'+id),app=document.getElementById('app'),key='gcm.mudi7.v1'
+let state={checks:{},log:{},page:0,way:0},floating=null,askAction=null
+try{let tmp=JSON.parse(localStorage.getItem(key));if(tmp&&tmp.checks&&tmp.log)state=tmp}catch{}
+const groups={
+router:[
+['Power up and sign in','Charge the Mudi 7. Join its default Wi-Fi using the label or screen. Open 192.168.8.1 in a browser. Set a separate router admin password.'],
+['Update before the job','With internet available, open System → Upgrade. Apply the current firmware, let the router restart and sign back in. Test the setup before taking it on set.'],
+['Leave GoodCloud off','Open Cloud Services → GoodCloud. Disable remote management if enabled. Local tethering works without it. GL.iNet reported unauthorized activity in November 2026.'],
+['Select 2.4 GHz + 6 GHz','Open Wireless. Set Usage Environment to match the location. Use Outdoor outside and follow the available band choices. The Mudi 7 can run 5 GHz or 6 GHz at one time.'],
+['Give the camera a dedicated network','Under 6 GHz Main Wi-Fi, use GREYCAT-TETHER-6G. Give 2.4 GHz a different name. Choose WPA3-only and a strong Wi-Fi password. Apply changes. Capture One reports better R5 II performance with WPA3-only in some setups.'],
+['Set the 2.5G Ethernet port to LAN','Network → Ethernet Ports → LAN → Apply. Connect the Mac via the USB-C Ethernet adapter. Reopen the admin page over Ethernet to confirm the link.'],
+['Decide whether the cart needs internet','Local transfer works without internet. For Capture One Live or delivery, configure the optional SIM or eSIM and test the upload separately.']],
+pair:[
+['Prepare the Mac','Wire the Mac to the Mudi LAN port. Open your Capture One Session and the Camera tool. Quit Canon EOS Utility. If prompted, allow Capture One to access the local network.'],
+['Prepare the R5 Mark II','Insert a fast CFexpress card with space. Set C-RAW if approved for the job. It transfers faster than RAW. Leave the camera USB-C port empty, including any charger.'],
+['Open the camera’s network menu','Network Settings → Network Function → Connect to EOS Utility → Add a device to connect to. Choose OK if prompted.'],
+['Join GREYCAT-TETHER-6G','Comm settings → New settings → LAN type → Wi-Fi. In Select network, choose the Mudi main network and enter its Wi-Fi password.'],
+['Let the Mudi assign the address','IP address setting → Auto setting. TCP/IPv6 → Disable. Confirm with OK and press SET to save if prompted.'],
+['Start pairing on the camera','Start pairing devices → OK. At the prompt to start EOS Utility, leave that app closed. Capture One discovers the camera through Bonjour.'],
+['Approve the pairing','In Capture One’s Camera dropdown, select the R5 Mark II if needed. When your Mac’s name appears on the camera, verify it and press OK. The camera saves this pairing.'],
+['Verify Fast mode','In Capture One, open Camera Settings → Wireless Mode → Fast. With a card installed, Fast normally activates automatically. Take a test shot and wait for the smaller RAW badge to clear.']],
+shoot:[
+['Place and power the router','Set it high on the cart, near the shooting area with a clear path to the camera. Check power and the active band. For exterior work, select Outdoor in Wireless.'],
+['Wire the Mac and open the Session','Connect Mudi LAN → Ethernet cable → USB-C adapter → Mac. Confirm Ethernet works before turning off Mac Wi-Fi. Check capture folder, naming counter and adjustments.'],
+['Reconnect the camera','Check CFexpress space, C-RAW and battery. Verify the first frame is also saved on the card. Clear the USB port and enable the network function. If needed, choose Connect to EOS Utility → saved Mac → OK.'],
+['Confirm the link','Choose the R5 II in the Camera dropdown if needed. Check Wireless Mode → Fast. If missing after 30 seconds, open Fix.'],
+['Shoot a test frame','Aim for an editable smaller RAW in 1–2 seconds. Check the filename, destination and applied adjustments. Wait for the badge to disappear and verify full dimensions.'],
+['Test at shooting distance','Shoot a short burst from the farthest camera position. Watch the Camera tool transfer bar and check that the backlog clears. Keep a USB tether ready.']],
+wrap:[
+['Let transfers finish','Keep the camera, router and Mac awake. Check the transfer and card-scan indicators. Look for any remaining smaller RAW badges in the Browser.'],
+['Reconcile before releasing cards','Compare the expected frame count and filenames with the card. Check full dimensions, recover missing originals and verify the job backups before clearing any card.']],
+usb:[
+['Pause shooting','Let pending RAW transfers finish if possible. Note any missing frames and keep the card safe. Leave the same Session open.'],
+['End the camera’s wireless connection','Disable the camera network function first. An active Wi-Fi connection can prevent USB tethering.'],
+['Connect the USB data tether','Plug the camera directly into the Mac. Select the R5 II in Capture One’s Camera dropdown if needed.'],
+['Verify the next frame','Check the Session, capture folder, next filename and adjustments. Shoot one frame and confirm it arrives.']],
+wifi:[
+['Unplug the camera completely','Pause capture. Disconnect the USB tether and any USB-C charger from the camera. Leave the Mac connected to Mudi Ethernet.'],
+['Open Capture One first','Keep the same Session open. Enable the camera network function. Select the saved Mac under Connect to EOS Utility if it does not rejoin.'],
+['Wait for discovery','Bonjour handles discovery. Choose the R5 II in the Camera dropdown if it does not auto-select. After 30 seconds, toggle the camera network function off and on.'],
+['Confirm Fast and shoot a test','Check filename, folder and adjustments. Confirm the full-resolution file replaces the smaller RAW. Use Fix before restarting Capture One.']]}
+const fixes=[
+['Camera missing from Capture One',['Unplug everything from the camera USB-C port. Quit EOS Utility. Open your Session in Capture One.','Check the camera SSID. The camera and Mac must both appear under Clients on the same Mudi. Avoid Guest Wi-Fi. Verify the Mac cable and LAN port role.','On the Mac, check System Settings → Privacy & Security → Local Network → Capture One, if listed.','Select the saved Mac on the camera. Check the Camera dropdown. After 30 seconds, cycle the camera network function with Capture One open.','Restart Capture One if still missing. Use Setup to pair again if the saved connection fails.']],
+['Camera cannot see the 6 GHz network',['Check Wireless → 6 GHz Main Wi-Fi. Enable SSID visibility and confirm the 5 GHz radio is off. Refresh the camera network list near the router.','If 6 GHz is unavailable for the location or camera, select 5 GHz instead, set a distinct main network name and repeat pairing. For a time-critical setup, switch to USB.']],
+['Frames land slowly',['Confirm the camera connected to the intended 6 GHz SSID. Check that the Mac uses Ethernet. Move the router into view.','Check Wireless Mode → Fast, card speed and C-RAW if the client allows it. Check WPA3-only at the next break. Changing router settings can interrupt the shoot.','Watch the transfer queue during a pause. If it keeps growing at production pace, switch to USB.']],
+['Connection keeps dropping',['Move closer and clear walls or metal obstacles. Test the actual route. Around 50 ft is a useful test point, not a guaranteed range.','Power the router at lunch. The advertised 13.5 hours is an upper estimate. Carry spare camera batteries.','Let Capture One reconnect and watch ReTether scan the card. Confirm the missing frames arrive. Use USB for moves beyond tested coverage.']],
+['Smaller RAW badge stays on a frame',['Keep the camera awake and let the transfer queue finish. Check the upper transfer bar and the card scan below it. Reconnect if needed.','Preserve the Session and card. Note affected frames. Once recording stops, safely remove the card and copy originals to a separate recovery folder.','Match by capture time and frame number. Import missing full-resolution originals separately and verify dimensions and edits before replacing anything. Recheck backups.']],
+['USB tether fails',['End the camera’s Wi-Fi connection. Check that the cable supports data and connect directly to the Mac. Quit EOS Utility, then choose the camera in Capture One.','Try a known-good cable and port. Verify the next file lands in the correct Session.']]]
+const fields=[
+['Setup','Record firmware and conditions so the next run is comparable.',['Date / location','Camera firmware','Mudi firmware','Capture One build','Card / file format','Band / security']],
+['Bench · 20 C-RAW frames','Time shutter to first editable RAW. Aim for 1–2 seconds. Then time the full queue separately.',['Typical delay (s)','Slowest delay (s)','Full files out of 20','Queue cleared (s)']],
+['Range','Walk away from the cart, then repeat with a wall in the path.',['Last reliable distance (ft)','First drop (ft)','Walls, position and recovery time*']],
+['Burst','Shoot at production pace. Stop and time how long the queue takes to clear.',['Frames / seconds','Backlog cleared (s)','Preview lag, skips or missing frames*']],
+['Switch','Time from last good frame to first verified frame after the change. Aim for about 30 seconds each way.',['Wireless to USB (s)','USB to wireless (s)']],
+['Power · 60 minutes','Log the start and end percentages after one hour of shooting. Note external power and frame count.',['Camera start (%)','Camera end (%)','Mudi start (%)','Mudi end (%)','Power, shot count and setup for next job*']]]
+const names=['Setup','On set','Switch','Fix','Test log']
+function save(){try{localStorage.setItem(key,JSON.stringify(state));$('saved').textContent='Saved locally in this browser · Export your log before moving the file.'}catch{$('saved').textContent='Session only. Export the log before closing.'}}
+function group(g,name){return '<h3>'+name+'</h3>'+groups[g].map(([a,b],i)=>'<label class="step"><input type="checkbox" data-check="'+g+i+'" '+(state.checks[g+i]?'checked':'')+'><span><b>'+a+'</b><span class="hint">'+b+'</span></span></label>').join('')}
+function progress(){let items=[...$('body').querySelectorAll('[data-check]')];if(items.length){let n=items.filter(x=>x.checked).length;$('counter').textContent=n+' / '+items.length;$('meter').max=items.length;$('meter').value=n}}
+function title(s){return '<div class="row"><h2>'+s+'</h2><small id="counter"></small></div><progress aria-label="Checklist progress" id="meter" value="0" max="1"></progress>'}
+function button(id,s){return '<button id="'+id+'">'+s+'</button>'}
+function logView(){return '<h2>Break test log</h2><p>One run per log. Export each run before clearing the fields.</p>'+fields.map(([name,tip,items],j)=>'<h3>'+name+'</h3><p>'+tip+'</p><div class="form">'+items.map((x,i)=>x.endsWith('*')?'<label class="wide">'+x.slice(0,-1)+'<textarea data-field="'+j+i+'"></textarea></label>':'<label>'+x+'<input data-field="'+j+i+'"></label>').join('')+'</div>').join('')}
+function reset(which){if(which==='log')state.log={};else for(let g of which)groups[g].forEach((_,i)=>delete state.checks[g+i]);save()}
+function ask(what,which){$('ask').hidden=false;$('ask').innerHTML=what+'<div class="actions">'+button('cancel','Cancel')+button('yes','Clear')+'</div>';$('cancel').onclick=()=>$('ask').hidden=true;$('yes').onclick=()=>{reset(which);render(false)}}
+function csv(){let a=[['Test','Measurement','Result']];fields.forEach(([g,t,l],j)=>l.forEach((k,i)=>a.push([g,k.replace('*',''),state.log[''+j+i]||''])));return a.map(r=>r.map(v=>'"'+v.replace(/^[\s]*[=+@-]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\r\n')}
+function download(){let a=app.ownerDocument.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv()],{type:'text/csv;charset=utf-8'}));a.download='GCM-Tether-'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.csv';app.ownerDocument.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function render(top=true){
+const i=state.page,w=state.way
+$('tabs').innerHTML=names.map((n,j)=>'<button aria-current="'+(i===j)+'">'+n+'</button>').join('')
+Array.from($('tabs').children).forEach((b,j)=>b.onclick=()=>{state.page=j;render()})
+$('ask').hidden=true
+let html='',left='',right='',dest=(i+1)%5
+if(i===0){
+html=title('First pairing')+'<div class="path"><div>R5 II<span>CFexpress</span></div><i>6 GHz</i><div>Mudi 7<span>LAN</span></div><i>Ethernet</i><div>MacBook<span>Capture One</span></div></div><p>Wire the Mac to remove a wireless hop. The camera stays free to move.</p>'+group('router','01 / Mudi 7 · GL-E5800 NA')+'<aside>Choose Connect to EOS Utility on the camera. Leave the EOS Utility app closed on the Mac.</aside>'+group('pair','02 / R5 Mark II + Capture One')
+left='Reset setup';right='On set →'
+}else if(i===1){
+html=title('Shoot day')+group('shoot','Before the first setup')+'<aside>Fast mode sends an editable smaller RAW first. Edits, crops and metadata carry over when the full file replaces it. Check metadata and dimensions before delivery.</aside>'+group('wrap','Before you wrap')
+left='New shoot';right='Switch connection →'
+}else if(i===2){
+html=title('Change connection')+'<p>Allow about 30 seconds each way until you know your kit. Pick one connection for the day when practical.</p><div class="actions"><button id="wire" aria-current="'+(!w)+'">Wireless → USB</button><button id="air" aria-current="'+!!w+'">USB → Wireless</button></div>'+group(w?'wifi':'usb',w?'Back to wireless':'Back to the cable')
+left='Reset direction';right='Troubleshoot →'
+}else if(i===3){
+html='<h2>What went wrong?</h2><p>Open a symptom. Try the steps in order.</p>'+fixes.map(([a,l])=>'<details><summary>'+a+'</summary><ol>'+l.map(x=>'<li>'+x+'</li>').join('')+'</ol></details>').join('')
+right='Test log →'
+}else{html=logView()+'<div class="actions">'+button('export','Export CSV')+'</div>';left='Clear log';right='Back to setup'}
+$('body').innerHTML=html
+$('foot').innerHTML=(left?button('clear',left):button('daily','On set'))+'<button class="next" id="next">'+right+'</button>'
+$('next').onclick=()=>{state.page=dest;render()}
+if(left)$('clear').onclick=()=>ask(['Clear router and pairing checks?','Clear shoot and wrap checks only?', 'Clear this direction only?', '', 'Clear all test results? Export first.'][i],[['router','pair'],['shoot','wrap'],[w?'wifi':'usb'],[],'log'][i])
+else $('daily').onclick=()=>{state.page=1;render()}
+if(i===2){$('wire').onclick=()=>{state.way=0;render()};$('air').onclick=()=>{state.way=1;render()}}
+if(i===4){$('export').onclick=download;app.querySelectorAll('[data-field]').forEach(el=>{el.value=state.log[el.dataset.field]||'';el.oninput=()=>{state.log[el.dataset.field]=el.value;save()}})}
+app.querySelectorAll('[data-check]').forEach(el=>el.onchange=()=>{state.checks[el.dataset.check]=el.checked;progress();save()})
+progress();save();if(top)app.ownerDocument.defaultView.scrollTo(0,0)
+}
+$('float').onclick=async()=>{
+if(floating){floating.close();return}
+if(!window.documentPictureInPicture){$('saved').textContent='Float unavailable here. Open in desktop Chrome or use a narrow window.';$('saved').scrollIntoView();return}
+try{
+let win=await window.documentPictureInPicture.requestWindow({width:430,height:690})
+floating=win
+win.document.head.appendChild(document.querySelector('style').cloneNode(true))
+win.document.body.appendChild(app);$('float').textContent='Dock guide'
+win.addEventListener('pagehide',()=>{document.body.prepend(app);floating=null;$('float').textContent='Float window ↗'},{once:true})
+}catch{floating=null;$('float').textContent='Float unavailable'}
+}
+render()
+</script></body></html>
