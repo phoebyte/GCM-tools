@@ -1,0 +1,2714 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Camera Menu Index</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f4;color:#202124;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}button,input{font:inherit;color:inherit}button,a{cursor:pointer}button{background:none;border:0;padding:0}button:hover{background:#efefec}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #498ddd}svg{vertical-align:middle}main,header>div{width:min(1150px,92%);margin:auto}header{background:white;border-bottom:1px solid #dededb}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header>div{height:68px}strong{font-size:20px;letter-spacing:-.7px}.brand{display:flex;align-items:center;gap:10px}.brand svg{width:32px}.mode{background:#f0f0ee;border-radius:9px;padding:4px}.mode button{padding:8px 16px;border-radius:6px;font-size:14px;font-weight:550;display:inline-flex;align-items:center;gap:7px}.mode [aria-pressed=true]{background:white;box-shadow:0 1px 4px #0002}.hero{position:relative;padding:40px 0 34px}.hero>div{width:66%;position:relative}small,.cap{font:600 12px ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#69696b}.cap{display:flex;align-items:center;gap:8px}.cap:before{content:'';width:17px;height:3px;background:#df302a}h1{font-size:clamp(38px,4.6vw,62px);letter-spacing:-.055em;margin:10px 0 22px;line-height:1.04}h1 span{font-size:14px;letter-spacing:0;vertical-align:middle;border:1px solid #ccc;border-radius:6px;padding:5px 8px;color:#666}#camera{position:absolute;right:1%;top:5%;height:90%;width:31%;object-fit:contain}.query{background:white;border:1px solid #cdcdca;border-radius:12px;box-shadow:0 3px 8px #00000008;display:flex;padding:8px 10px 8px 18px;align-items:center;gap:12px}.query:focus-within{border-color:#555}.query input::placeholder{color:#66686c;opacity:1}.query input{color-scheme:light;background:#fff;color:#202124;caret-color:#202124;min-width:0;flex:1;border:none;outline:none;font-size:17px}.query button{background:#202124;color:white;border-radius:8px;width:40px;height:40px;font-size:22px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chips button{border:1px solid #dadad7;border-radius:20px;font-size:14px;padding:7px 13px;background:#fff}.chips button:hover{border-color:#777}
+.workspace{display:grid;grid-template-columns:37% 1fr;gap:20px;align-items:start}article,aside{background:white;border:1px solid #dfdfdc;border-radius:15px;overflow:hidden}.heading{padding:21px 22px 17px}h2{font-size:20px;letter-spacing:-.6px;margin:0}#tabs{display:flex;padding:0 16px 16px;gap:5px}#tabs button{height:41px;flex:1;background:#f5f5f4;border-radius:7px;color:var(--c);font-size:15px;font-weight:700}#tabs button[aria-pressed=true]{background:var(--c);color:white}#tabs button:hover{box-shadow:inset 0 0 0 1px var(--c)}.page,.item,.result{width:100%;display:flex;align-items:center;text-align:left;gap:12px;padding:14px 21px}.page{border-top:1px solid #ececea;font-weight:600}.page b,.tag{font:600 13px ui-monospace,monospace;color:var(--c)}.page span,.item span,.result span{margin-left:auto}.item{font-size:15px;padding:11px 21px 11px 50px;color:#505154}.item.active,.result.active{background:color-mix(in srgb,var(--c) 8%,white);color:var(--c);font-weight:600}.result{border-top:1px solid #eee;line-height:1.5}.result small{display:block;letter-spacing:.4px}.link,a{font-size:14px;color:#58595b;text-decoration:underline;text-underline-offset:3px}.flow{padding:24px 30px 28px;background:radial-gradient(#e4e4e1 .85px,transparent 1px) 0 0/15px 15px;border-top:1px solid #eee}h3{margin:0 0 22px;font-size:26px;letter-spacing:-.8px}.step{display:flex;align-items:center;gap:14px;background:white;border:1px solid #d8d8d5;border-radius:9px;padding:12px 16px;max-width:490px;margin:auto;box-shadow:0 2px 3px #00000006;font-weight:550;line-height:1.35}.step i{display:grid;place-items:center;background:#eee;color:#555;width:26px;height:26px;flex-shrink:0;border-radius:50%;font:600 13px monospace}.last{background:#202124;color:white;border-color:#202124}.last i{background:#444;color:white}.arrow{height:25px;display:grid;place-items:center;color:#888}.tip{margin:21px auto 0;max-width:490px;font-size:15px;line-height:1.55;color:#505154;background:white;padding:8px 0}.tip b{color:#222}footer{padding:22px 0 38px;color:#666;font-size:14px;line-height:1.6}#list{max-height:640px;overflow:auto}.empty{padding:20px;line-height:1.6}#back{display:none}
+@media(max-width:800px){.hero>div{width:100%}#camera{height:100px;top:5px;right:0;width:24%}.workspace{grid-template-columns:1fr}#back{display:inline}.hero{padding:24px 0}.mode button{padding:8px}.mode svg{display:none}.flow{padding:20px 16px}.brand{gap:6px}strong{font-size:17px}.chips button{font-size:13px;padding:6px 10px}.query input{font-size:16px}.heading{padding:18px 16px}#list{max-height:450px}article{scroll-margin-top:10px}h1{font-size:clamp(26px,7vw,40px)}h1 span{font-size:11px;padding:3px}#camera{max-height:84px}.hero{padding-top:20px}.cap{font-size:11px}}
+
+.picker{position:relative;display:inline-flex;align-items:center;gap:12px;cursor:pointer}
+#modelName{font:inherit;color:inherit;letter-spacing:inherit;padding:0;border:0}
+.picker svg{color:#747479}.picker:hover svg{color:#d53530}
+#model{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.picker:focus-within{outline:3px solid #498ddd;outline-offset:5px;border-radius:4px}
+@media(max-width:600px){.picker{gap:6px}.picker svg{width:17px}h1{font-size:6.6vw}#mark{font-size:10px}}
+
+[hidden]{display:none!important}
+#views{display:flex;align-items:stretch;gap:16px;border-bottom:1px solid #d7d7d3;margin:0 0 18px;scroll-margin:12px}
+#views button{padding:10px 1px 12px;font-size:15px;font-weight:600;color:#606165;border-bottom:3px solid transparent}
+#views button[aria-pressed=true]{color:#202124;border-color:#da312a}
+#views #wirelessTab svg{margin-right:4px;color:#cf332e}
+#wireless{display:grid;grid-template-columns:1.65fr 1fr;gap:20px;align-items:start}
+.hero:has(#wirelessTab[aria-pressed=true]){padding-bottom:5px}
+.openWifi{border-radius:8px;background:#202124;color:white;padding:13px 16px}.openWifi:hover{background:#424345}
+.meter{padding:0 22px 20px}.meter progress{flex:1;min-width:0;accent-color:#258254;height:9px}
+.check{display:flex;align-items:flex-start;gap:14px;padding:18px 22px;line-height:1.5;color:#55565a;border-top:1px solid #eee;cursor:pointer}
+.check b{display:block;color:#202124;font-size:17px;margin:4px 0}.check input{width:20px;height:20px;flex:none;margin:3px 0;accent-color:#218259}
+.check:has(:checked){background:#f1f8f3}.check:has(:checked) small{color:#218259}
+.notes{padding:24px;line-height:1.55}.notes h2{margin:18px 0 6px}.notes p{margin:0 0 14px;color:#505154}.notes a{display:block;margin-top:14px}summary{font-weight:600;cursor:pointer}details{padding:16px 0;border-block:1px solid #eee}details p{padding-top:10px}
+.page,.step,.result{overflow-wrap:anywhere}
+@media(max-width:800px){#wireless{grid-template-columns:1fr}#views{gap:10px}#views button{font-size:14px}#views button:first-child{flex:none}.check{padding:16px}.meter small{letter-spacing:0}#tabs{padding-inline:10px;gap:3px}#tabs button{font-size:13px}}
+#tabs button{min-width:0}.tagline{font:600 12px ui-monospace,monospace;letter-spacing:.6px;text-transform:uppercase;color:#747477;margin:0 0 8px}.item{overflow-wrap:anywhere}
+body.gfx h1{font-size:clamp(30px,4.2vw,56px)}@media(max-width:650px){body.gfx h1{font-size:6vw}}.page{overflow-wrap:anywhere}</style>
+<header><div><div class=brand><svg viewBox="0 0 32 32" fill="none" stroke="#da312a" stroke-width="3"><path d="M2 11V3h8m12 0h8v8M2 21v8h8m12 0h8v-8"/><circle cx="16" cy="16" r="6"/></svg><strong>Menu Index</strong></div><div class=mode id=mode></div></div></header>
+<main><section class=hero><img id=camera src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjQwIj48ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJib2R5IiB4Mj0iLjIiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNTI1MjUzIi8+PHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iIzI5MjkyYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEyMTIxMyIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iZ2xhc3MiIHgyPSIxIiB5Mj0iLjciPjxzdG9wIHN0b3AtY29sb3I9IiMzMzM4M2MiLz48c3RvcCBvZmZzZXQ9Ii40OCIgc3RvcC1jb2xvcj0iIzFiMjAyNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEwMTMxNSIvPjwvbGluZWFyR3JhZGllbnQ+CjxwYXR0ZXJuIGlkPSJkb3QiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjEiIGN5PSIxIiByPSIuNyIgZmlsbD0iIzg4OCIgb3BhY2l0eT0iLjMiLz48L3BhdHRlcm4+CjxnIGlkPSJrZXkiPjxjaXJjbGUgcj0iOSIgZmlsbD0iIzA5MDkwOSIvPjxjaXJjbGUgcj0iNy43IiBmaWxsPSJ1cmwoI2JvZHkpIiBzdHJva2U9IiM1NDU0NTYiLz48L2c+CjwvZGVmcz4KPGVsbGlwc2UgY3g9IjE3NiIgY3k9IjIyMCIgcng9IjE1MCIgcnk9IjUiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wOSIvPgo8ZyBzdHJva2U9IiMxMDEwMTIiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0idXJsKCNib2R5KSI+PHJlY3QgeD0iMTk5IiB5PSIzMyIgd2lkdGg9IjQyIiBoZWlnaHQ9IjI1IiByeD0iNSIvPjxyZWN0IHg9IjMxIiB5PSIzMyIgd2lkdGg9IjQwIiBoZWlnaHQ9IjE3IiByeD0iNCIvPjxwYXRoIGQ9Ik0xNiA2MlExNiA0OSAzMCA0Nkw5NyA0MCAxMTggMTZIMTcwTDE4NyAzOSAyNTAgNDRRMjU4IDI5IDI3NiAzMUwzMjIgNDJRMzQxIDQ3IDM0MSA2OFYyMDVRMzQxIDIxOCAzMjYgMjE4SDI5UTE2IDIxOCAxNiAyMDVaIi8+PHBhdGggZD0iTTI2OCA0MlEyNDkgNTcgMjYyIDkwTDMxNCAxMTggMzExIDIxM0gzMzJMMzM5IDIwMVY2MUwzMjQgNDdaIiBmaWxsPSJ1cmwoI2RvdCkiLz4KPHJlY3QgeD0iOTYiIHk9IjIwIiB3aWR0aD0iOTQiIGhlaWdodD0iNjAiIHJ4PSIxNiIvPjxyZWN0IHg9IjEwNSIgeT0iMjYiIHdpZHRoPSI3NiIgaGVpZ2h0PSI0NiIgcng9IjEyIiBmaWxsPSIjMTExIi8+PHJlY3QgeD0iMTE5IiB5PSIzMyIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0idXJsKCNnbGFzcykiIHN0cm9rZT0iIzQ0NCIvPgo8cmVjdCB4PSIyMiIgeT0iODUiIHdpZHRoPSIyMDIiIGhlaWdodD0iMTI3IiByeD0iNiIvPjxyZWN0IHg9IjMzIiB5PSI5MSIgd2lkdGg9IjE4MiIgaGVpZ2h0PSIxMTQiIHJ4PSI0IiBmaWxsPSIjMGMwZDBlIi8+PHJlY3QgeD0iNDIiIHk9Ijk2IiB3aWR0aD0iMTY0IiBoZWlnaHQ9IjEwMiIgZmlsbD0idXJsKCNnbGFzcykiLz48L2c+CjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2FhYSIgc3Ryb2tlLXdpZHRoPSIuNjUiIG9wYWNpdHk9Ii41Ij48cGF0aCBkPSJNOTcgOTdWMTk3TTE1MSA5N1YxOTdNNDMgMTMwSDIwNk00MyAxNjRIMjA2Ii8+PC9nPjxwYXRoIGQ9Ik0xMDcgMTQwVjEzNEgxMTRNMTM0IDEzNEgxNDFWMTQwTTEwNyAxNTRWMTYwSDExNE0xMzQgMTYwSDE0MVYxNTQiIHN0cm9rZT0iI2ZhNGI0MSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxnIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Cjx1c2UgaHJlZj0iI2tleSIgeD0iNDAiIHk9IjYxIi8+PHRleHQgeD0iNDAiIHk9IjYzIiBmb250LXNpemU9IjUiPk1FTlU8L3RleHQ+PHVzZSBocmVmPSIja2V5IiB4PSI2NyIgeT0iNjEiLz48dGV4dCB4PSI2NyIgeT0iNjMiIGZvbnQtc2l6ZT0iNSI+UkFURTwvdGV4dD48dXNlIGhyZWY9IiNrZXkiIHg9IjIwMyIgeT0iNjIiLz48dGV4dCB4PSIyMDMiIHk9IjY0IiBmb250LXNpemU9IjgiPjwvdGV4dD48dXNlIGhyZWY9IiNrZXkiIHg9IjI3MiIgeT0iNjMiLz48dGV4dCB4PSIyNzIiIHk9IjY1IiBmb250LXNpemU9IjUiPkFGLU9OPC90ZXh0Pjx1c2UgaHJlZj0iI2tleSIgeD0iMzAwIiB5PSI2NSIvPjx0ZXh0IHg9IjMwMCIgeT0iNjciIGZvbnQtc2l6ZT0iOCI+4pyxPC90ZXh0Pjx1c2UgaHJlZj0iI2tleSIgeD0iMzI0IiB5PSI2OSIvPjx0ZXh0IHg9IjMyNCIgeT0iNzEiIGZvbnQtc2l6ZT0iOCI+4oqePC90ZXh0Pjx1c2UgaHJlZj0iI2tleSIgeD0iMjM3IiB5PSIxMDYiLz48dGV4dCB4PSIyMzciIHk9IjEwOCIgZm9udC1zaXplPSI4Ij7ilqc8L3RleHQ+PHVzZSBocmVmPSIja2V5IiB4PSIyNTkiIHk9IjEwNiIvPjx0ZXh0IHg9IjI1OSIgeT0iMTA4IiBmb250LXNpemU9IjgiPlE8L3RleHQ+PHVzZSBocmVmPSIja2V5IiB4PSIyOTIiIHk9IjEwNSIvPjx0ZXh0IHg9IjI5MiIgeT0iMTA3IiBmb250LXNpemU9IjUiPklORk88L3RleHQ+PHVzZSBocmVmPSIja2V5IiB4PSIyNDUiIHk9IjE5NiIvPjx0ZXh0IHg9IjI0NSIgeT0iMTk4IiBmb250LXNpemU9IjgiPuKWtjwvdGV4dD48dXNlIGhyZWY9IiNrZXkiIHg9IjI3NiIgeT0iMTk2Ii8+PHRleHQgeD0iMjc2IiB5PSIxOTgiIGZvbnQtc2l6ZT0iOCI+w5c8L3RleHQ+CjxjaXJjbGUgY3g9IjIzNCIgY3k9Ijc2IiByPSIxNCIgZmlsbD0iIzEwMTAxMSIvPjxjaXJjbGUgY3g9IjIzNCIgY3k9Ijc2IiByPSIxMCIgZmlsbD0idXJsKCNib2R5KSIgc3Ryb2tlPSIjNTc1NzU3Ii8+PGNpcmNsZSBjeD0iMjY3IiBjeT0iMTUxIiByPSIzMSIgZmlsbD0iIzA4MDgwOSIvPjxjaXJjbGUgY3g9IjI2NyIgY3k9IjE1MSIgcj0iMjciIGZpbGw9InVybCgjYm9keSkiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtZGFzaGFycmF5PSIxLjQgMi40Ii8+PGNpcmNsZSBjeD0iMjY3IiBjeT0iMTUxIiByPSIxNSIgZmlsbD0iIzEwMTAxMCIgc3Ryb2tlPSIjNDg0ODQ4Ii8+PHRleHQgeD0iMjY3IiB5PSIxNTQiPlNFVDwvdGV4dD48Y2lyY2xlIGN4PSIzMDUiIGN5PSIxOTQiIHI9IjIuNiIgZmlsbD0iI2UxM2UzMiIvPjx0ZXh0IHg9IjU1IiB5PSIxMDgiPk08L3RleHQ+PHRleHQgeD0iMTgzIiB5PSIxMDgiPlJBVzwvdGV4dD48dGV4dCB4PSIxMjQiIHk9IjE5MSIgbGV0dGVyLXNwYWNpbmc9IjEiPjEvMjAw44CAIEY4LjDjgIAgSVNPIDEwMDwvdGV4dD48L2c+PC9zdmc+Cg==" alt=""><div><div class=cap>Camera guide</div><h1><label class=picker><span id=modelName></span><span id=mark></span><svg width=23 height=23 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=2.5><path d="m5 9 7 7 7-7"/></svg><select id=model aria-label="Choose camera"></select></label></h1>
+<nav id=views aria-label="Guide views" hidden><button id=indexTab>Menu index</button><button id=wirelessTab><svg width=19 height=19 viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=2 stroke-linecap=round><path d="M2 8Q12-1 22 8M5 12Q12 5 19 12M8 16Q12 12 16 16M12 20v-1"/></svg> Wireless tethering with Capture One</button></nav>
+<form id=finder class=query><svg width=21 height=21 viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=2><circle cx=10 cy=10 r=7 /><path d="M15 15l7 7"/></svg><input id=q type=search aria-label="Describe a task or search settings" placeholder="What are you trying to do?" autocomplete=off><button aria-label="Show best match">→</button></form><div id=chips class=chips></div></div></section>
+<section id=wireless hidden>
+<article><div class="heading row"><h2 id=pairTitle>Pair the R5 Mark II</h2><button class=link id=restart>Reset checklist</button></div>
+<div class="row meter"><progress id=count max=7 value=0></progress><small id=done aria-live=polite></small></div><div id=checklist></div></article>
+<aside id=pairNotes class=notes><div class=cap>Capture One Pro · Mac</div><h2>Before you pair</h2><p>Insert a memory card. A dedicated router works well on set. Use 5 or 6 GHz where supported. The Mac can also connect by Ethernet to the same router.</p>
+<h2>Fast mode · 16.8+</h2><p>With a card inserted, Fast mode starts automatically on supported setups. Check <b>Camera Settings → Wireless Mode → Fast</b>. Choose Standard for regular transfers.</p><p>A smaller editable RAW arrives first. Wait for the full-resolution RAW to replace it before wrapping.</p>
+<details><summary>Mac missing from the camera?</summary><p>Check that both devices are on the same local network, Airplane mode is off, and EOS Utility is closed. Return to the pairing step with Capture One open.</p></details>
+<a target=_blank rel=noopener href="https://support.captureone.com/hc/en-us/articles/4409338902417-Canon-wireless-tethering-setup-guide">Capture One pairing guide ↗</a>
+<a target=_blank rel=noopener href="https://support.captureone.com/hc/en-us/articles/35841313187357-2nd-Gen-Wireless-Tethering-for-Canon">Fast mode guide ↗</a>
+</aside></section>
+<div id=index class=workspace><aside id=browse><div class="heading row"><h2 id=label>Browse menus</h2><button id=clear class=link>Clear search</button></div><div id=tabs></div><div id=list></div></aside>
+<article id=path><div class="heading row"><h2>Menu path</h2><button class=link id=back>↑ Browse</button><a id=guide target=_blank rel=noopener>Canon guide ↗</a></div><div class=flow id=flow aria-live=polite></div></article></div>
+<footer><span id=bodyName></span> · <span id=exposureModes>Creative shooting modes (P, Tv, Av, M).</span> Auto, lens and firmware settings can change what appears. <a id=manual target=_blank rel=noopener href="https://cam.start.canon/en/C003/manual/html/index.html">Advanced User Guide ↗</a></footer></main>
+<script>const r5Menus=[
+ {
+  "url": "UG-03_Shooting-1_0020.html",
+  "tab": [
+   [
+    "Shooting 1",
+    [
+     "Image quality",
+     "Dual Pixel RAW",
+     "Cropping/aspect ratio"
+    ]
+   ],
+   [
+    "Shooting 2",
+    [
+     "Expo.comp./AEB",
+     "ISO speed settings",
+     "HDR PQ settings",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority",
+     "Anti-flicker shoot.",
+     "External Speedlite control"
+    ]
+   ],
+   [
+    "Shooting 3",
+    [
+     "White balance",
+     "Custom White Balance",
+     "WB Shift/Bkt.",
+     "Color space",
+     "Picture Style",
+     "Clarity",
+     "Lens aberration correction"
+    ]
+   ],
+   [
+    "Shooting 4",
+    [
+     "Long exp. noise reduction",
+     "High ISO speed NR",
+     "Dust Delete Data"
+    ]
+   ],
+   [
+    "Shooting 5",
+    [
+     "Multiple exposure",
+     "HDR Mode",
+     "Focus bracketing",
+     "IBIS High resolution shot"
+    ]
+   ],
+   [
+    "Shooting 6",
+    [
+     "Interval timer",
+     "Bulb timer",
+     "Shutter mode",
+     "Release shutter without card"
+    ]
+   ],
+   [
+    "Shooting 7",
+    [
+     "IS (Image Stabilizer) mode",
+     "Touch Shutter",
+     "Image review",
+     "High speed display",
+     "Metering timer",
+     "Expo. simulation",
+     "Shooting info. disp."
+    ]
+   ],
+   [
+    "Shooting 8",
+    [
+     "VF display format",
+     "Disp. performance"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-03_Shooting-2_0020.html",
+  "tab": [
+   [
+    "Shooting 1",
+    [
+     "Movie rec quality",
+     "Movie cropping",
+     "Sound recording"
+    ]
+   ],
+   [
+    "Shooting 2",
+    [
+     "Exposure comp.",
+     "ISO speed settings",
+     "HDR PQ settings",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority",
+     "Av 1/8-stop incr.",
+     "Auto slow shutter"
+    ]
+   ],
+   [
+    "Shooting 3",
+    [
+     "White balance",
+     "Custom White Balance",
+     "WB correction",
+     "Picture Style",
+     "Canon Log settings",
+     "Clarity"
+    ]
+   ],
+   [
+    "Shooting 4",
+    [
+     "Lens aberration correction",
+     "High ISO speed NR"
+    ]
+   ],
+   [
+    "Shooting 5",
+    [
+     "HDR Movie Recording",
+     "Time-lapse movie"
+    ]
+   ],
+   [
+    "Shooting 6",
+    [
+     "Movie self-timer",
+     "Remote control"
+    ]
+   ],
+   [
+    "Shooting 7",
+    [
+     "IS (Image Stabilizer) mode",
+     "Shutter btn function for movies",
+     "Metering timer",
+     "Zebra settings",
+     "Shooting info. disp.",
+     "VF display format"
+    ]
+   ],
+   [
+    "Shooting 8",
+    [
+     "Auto pwr off temp.",
+     "Standby: Low res.",
+     "HDMI display",
+     "HDMI RAW output",
+     "Time code"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-04_AF-Drive_0020.html",
+  "tab": [
+   [
+    "AF1",
+    [
+     "AF operation",
+     "AF method",
+     "Subject to detect",
+     "Eye detection",
+     "Continuous AF",
+     "Touch & drag AF settings"
+    ]
+   ],
+   [
+    "AF2",
+    [
+     "MF peaking settings",
+     "Focus guide",
+     "AF-assist beam firing"
+    ]
+   ],
+   [
+    "AF3",
+    [
+     "Case 1",
+     "Case 2",
+     "Case 3",
+     "Case 4",
+     "Case A",
+     "Tracking sensitivity",
+     "Accel./decel. tracking"
+    ]
+   ],
+   [
+    "AF4",
+    [
+     "Lens electronic MF",
+     "One-Shot AF release prior.",
+     "Switching tracked subjects",
+     "Lens drive when AF impossible",
+     "Limit AF methods",
+     "AF method selection control",
+     "Orientation linked AF point"
+    ]
+   ],
+   [
+    "AF5",
+    [
+     "Initial Servo AF pt for Face+Tracking",
+     "Focus ring rotation",
+     "RF lens MF focus ring sensitivity",
+     "Multi-controller sensitivity – AF pt select",
+     "Electronic full-time MF"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-04_AF-Drive_0030.html",
+  "tab": [
+   [
+    "AF1",
+    [
+     "AF method",
+     "Subject to detect",
+     "Eye detection",
+     "Movie Servo AF",
+     "Touch & drag AF settings"
+    ]
+   ],
+   [
+    "AF2",
+    [
+     "MF peaking settings",
+     "Focus guide"
+    ]
+   ],
+   [
+    "AF3",
+    [
+     "Movie Servo AF speed",
+     "Movie Servo AF track sens.",
+     "Lens electronic MF",
+     "Switching tracked subjects",
+     "Lens drive when AF impossible",
+     "Limit AF methods",
+     "AF method selection control"
+    ]
+   ],
+   [
+    "AF4",
+    [
+     "Focus ring rotation",
+     "RF lens MF focus ring sensitivity",
+     "Multi-controller sensitivity – AF pt select",
+     "Electronic full-time MF"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-05_Playback_0020.html",
+  "tab": [
+   [
+    "Playback 1",
+    [
+     "Protect images",
+     "Erase images",
+     "Rotate stills",
+     "Change mov rotate info",
+     "Rating",
+     "Protect when setting the rating",
+     "Image copy"
+    ]
+   ],
+   [
+    "Playback 2",
+    [
+     "Print order",
+     "Photobook Set-up"
+    ]
+   ],
+   [
+    "Playback 3",
+    [
+     "RAW processing (RAW/DPRAW)",
+     "DPRAW processing",
+     "Resize",
+     "Cropping",
+     "HEIF→JPEG conversion"
+    ]
+   ],
+   [
+    "Playback 4",
+    [
+     "Slide show",
+     "Set image search conditions",
+     "Magnificatn (apx)",
+     "Image jump with dial",
+     "Switch dials",
+     "Protect / voice memo button function",
+     "Memo audio quality"
+    ]
+   ],
+   [
+    "Playback 5",
+    [
+     "Playback information display",
+     "Highlight alert",
+     "AF point disp.",
+     "Playback grid",
+     "Movie play count",
+     "HDMI HDR output"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-06_Network_0020.html",
+  "tab": [
+   [
+    "Wireless features 1",
+    [
+     "Wi-Fi/Bluetooth connection",
+     "Airplane mode",
+     "Wi-Fi settings",
+     "Bluetooth settings",
+     "Nickname",
+     "GPS device settings",
+     "Image transfer"
+    ]
+   ],
+   [
+    "Wireless features 2",
+    [
+     "Save/load comm. settings on card",
+     "Reset communication settings"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-07_Set-up_0020.html",
+  "tab": [
+   [
+    "Set-up 1",
+    [
+     "Record func+card/folder sel.",
+     "File numbering",
+     "File name",
+     "Format card",
+     "Auto rotate",
+     "Add rotate info",
+     "Date/Time/Zone"
+    ]
+   ],
+   [
+    "Set-up 2",
+    [
+     "Language",
+     "Video system",
+     "Help text size",
+     "Beep",
+     "Headphone volume",
+     "Power saving",
+     "Eco mode"
+    ]
+   ],
+   [
+    "Set-up 3",
+    [
+     "Screen/viewfinder display",
+     "Screen brightness",
+     "Viewfinder brightness",
+     "Screen/viewfinder color tone",
+     "Fine-tune VF color tone",
+     "UI magnification"
+    ]
+   ],
+   [
+    "Set-up 4",
+    [
+     "HDMI resolution",
+     "Touch control",
+     "Multi function lock",
+     "Shutter at shutdown",
+     "Sensor cleaning",
+     "Manage password"
+    ]
+   ],
+   [
+    "Set-up 5",
+    [
+     "Reset camera",
+     "Custom shooting mode (C1-C3)",
+     "Save/load cam settings on card"
+    ]
+   ],
+   [
+    "Set-up 6",
+    [
+     "Battery info.",
+     "Copyright information",
+     "Show log",
+     "Manual/software URL",
+     "Certification Logo Display",
+     "Firmware"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-08_Custom_0020.html",
+  "tab": [
+   [
+    "Custom Functions 1",
+    [
+     "Exposure level increments",
+     "ISO speed setting increments",
+     "Speed from metering/ISO Auto",
+     "Bracketing auto cancel",
+     "Bracketing sequence",
+     "Number of bracketed shots",
+     "Safety shift"
+    ]
+   ],
+   [
+    "Custom Functions 2",
+    [
+     "Same expo. for new aperture",
+     "AE lock meter. mode after focus",
+     "Restrict shooting modes",
+     "Set shutter speed range",
+     "Set aperture range"
+    ]
+   ],
+   [
+    "Custom Functions 3",
+    [
+     "Dial direction during Tv/Av",
+     "Control ring rotation",
+     "Customize buttons",
+     "Customize dials",
+     "Clear customized settings"
+    ]
+   ],
+   [
+    "Custom Functions 4",
+    [
+     "Add cropping information",
+     "Audio compression",
+     "Default Erase option",
+     "Release shutter w/o lens",
+     "Retract lens on power off",
+     "Add IPTC information"
+    ]
+   ],
+   [
+    "Custom Functions 5",
+    [
+     "Clear all Custom Func. (C.Fn)"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-08_Custom_0040.html",
+  "tab": [
+   [
+    "My Menu",
+    [
+     "Add My Menu tab",
+     "Delete all My Menu tabs",
+     "Delete all items",
+     "Menu display"
+    ]
+   ]
+  ]
+ }
+]
+</script><script>const r6Menus=[
+ {
+  "url": "UG-04_Shooting-1_0020.html",
+  "tab": [
+   [
+    "Shooting 1",
+    [
+     "Image quality",
+     "Dual Pixel RAW",
+     "Cropping/aspect ratio",
+     "Digital tele-conv"
+    ]
+   ],
+   [
+    "Shooting 2",
+    [
+     "Expo.comp./AEB",
+     "ISO speed settings",
+     "HDR shooting",
+     "HDR Mode",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority"
+    ]
+   ],
+   [
+    "Shooting 3",
+    [
+     "Anti-flicker shoot.",
+     "HF anti-flicker shooting",
+     "External Speedlite control",
+     "Metering mode"
+    ]
+   ],
+   [
+    "Shooting 4",
+    [
+     "White balance",
+     "Custom White Balance",
+     "WB Shift/Bkt.",
+     "Color space",
+     "Picture Style",
+     "Clarity",
+     "Shooting creative filters"
+    ]
+   ],
+   [
+    "Shooting 5",
+    [
+     "Lens aberration correction",
+     "Long exp. noise reduction",
+     "High ISO speed NR",
+     "Dust Delete Data"
+    ]
+   ],
+   [
+    "Shooting 6",
+    [
+     "Multiple exposure",
+     "RAW burst mode",
+     "Focus bracketing"
+    ]
+   ],
+   [
+    "Shooting 7",
+    [
+     "Drive mode",
+     "Interval timer",
+     "Bulb timer",
+     "Silent shutter function",
+     "Shutter mode",
+     "Release shutter without card"
+    ]
+   ],
+   [
+    "Shooting 8",
+    [
+     "IS (Image Stabilizer) mode",
+     "Customize Quick Controls",
+     "Touch Shutter",
+     "Image review",
+     "High speed display",
+     "Metering timer"
+    ]
+   ],
+   [
+    "Shooting 9",
+    [
+     "Display simulation",
+     "OVF sim. view assist",
+     "Shooting info. disp.",
+     "VF display format",
+     "Disp. performance"
+    ]
+   ],
+   [
+    "Shooting 10",
+    [
+     "Movie rec. size",
+     "Sound recording",
+     "ISO speed settings",
+     "Auto slow shutter",
+     "Shutter btn function for movies"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-04_Shooting-2_0020.html",
+  "tab": [
+   [
+    "Shooting 1",
+    [
+     "Movie rec. size",
+     "High Frame Rate",
+     "Movie cropping",
+     "Digital zoom",
+     "Sound recording"
+    ]
+   ],
+   [
+    "Shooting 2",
+    [
+     "Exposure comp.",
+     "ISO speed settings",
+     "HDR shooting",
+     "HDR Movie Recording",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority",
+     "HF anti-flicker shooting"
+    ]
+   ],
+   [
+    "Shooting 3",
+    [
+     "Av 1/8-stop incr.",
+     "Auto slow shutter"
+    ]
+   ],
+   [
+    "Shooting 4",
+    [
+     "White balance",
+     "Custom White Balance",
+     "WB correction",
+     "Picture Style",
+     "Canon Log settings",
+     "Clarity",
+     "Shooting creative filters"
+    ]
+   ],
+   [
+    "Shooting 5",
+    [
+     "Lens aberration correction",
+     "High ISO speed NR"
+    ]
+   ],
+   [
+    "Shooting 6",
+    [
+     "Pre-recording set.",
+     "Time-lapse movie",
+     "Movie self-timer"
+    ]
+   ],
+   [
+    "Shooting 7",
+    [
+     "IS (Image Stabilizer) mode",
+     "Customize Quick Controls",
+     "Shutter btn function for movies",
+     "Metering timer",
+     "False color set.",
+     "Zebra settings",
+     "Shooting info. disp."
+    ]
+   ],
+   [
+    "Shooting 8",
+    [
+     "Quick Ctrl screen",
+     "VF display format",
+     "Standby: Low res.",
+     "HDMI display",
+     "HDMI RAW output",
+     "Time code"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-05_AF-Drive_0020.html",
+  "tab": [
+   [
+    "AF1",
+    [
+     "AF operation",
+     "AF area",
+     "Whole area tracking Servo AF",
+     "Subject to detect",
+     "Eye detection",
+     "Switching tracked subjects",
+     "Focus mode"
+    ]
+   ],
+   [
+    "AF2",
+    [
+     "Case 1",
+     "Case 2",
+     "Case 3",
+     "Case 4",
+     "Case A",
+     "Tracking sensitivity",
+     "Accel./decel. tracking"
+    ]
+   ],
+   [
+    "AF3",
+    [
+     "One-Shot AF release prior.",
+     "Preview AF",
+     "Lens drive when AF impossible",
+     "AF-assist beam firing"
+    ]
+   ],
+   [
+    "AF4",
+    [
+     "Touch & drag AF settings",
+     "Limit AF areas",
+     "AF area selection control",
+     "Multi-controller sensitivity – AF pt select",
+     "Orientation linked AF point",
+     "Limit subject to detect",
+     "L/R eye detection"
+    ]
+   ],
+   [
+    "AF5",
+    [
+     "MF peaking settings",
+     "Focus guide",
+     "Movie Servo AF"
+    ]
+   ],
+   [
+    "AF6",
+    [
+     "Electronic full-time MF",
+     "Lens electronic MF",
+     "Focus/control ring",
+     "Focus ring rotation",
+     "RF lens MF focus ring sensitivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-05_AF-Drive_0030.html",
+  "tab": [
+   [
+    "AF1",
+    [
+     "Movie Servo AF",
+     "AF area",
+     "Subject to detect",
+     "Eye detection",
+     "Switching tracked subjects",
+     "Focus mode"
+    ]
+   ],
+   [
+    "AF2",
+    [
+     "Movie Servo AF speed",
+     "Movie Servo AF track sens."
+    ]
+   ],
+   [
+    "AF3",
+    [
+     "Lens drive when AF impossible"
+    ]
+   ],
+   [
+    "AF4",
+    [
+     "Touch & drag AF settings",
+     "Limit AF areas",
+     "AF area selection control",
+     "Multi-controller sensitivity – AF pt select",
+     "Limit subject to detect",
+     "L/R eye detection"
+    ]
+   ],
+   [
+    "AF5",
+    [
+     "MF peaking settings",
+     "Focus guide"
+    ]
+   ],
+   [
+    "AF6",
+    [
+     "Electronic full-time MF",
+     "Lens electronic MF",
+     "Focus/control ring",
+     "Focus ring rotation",
+     "RF lens MF focus ring sensitivity"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-06_Playback_0020.html",
+  "tab": [
+   [
+    "Playback 1",
+    [
+     "Protect images",
+     "Erase images",
+     "Rotate stills",
+     "Change mov rotate info",
+     "Rating",
+     "Protect when setting the rating",
+     "Image copy"
+    ]
+   ],
+   [
+    "Playback 2",
+    [
+     "Print order",
+     "Photobook Set-up"
+    ]
+   ],
+   [
+    "Playback 3",
+    [
+     "RAW processing (RAW/DPRAW)",
+     "Creative Assist",
+     "Quick Control RAW processing",
+     "DPRAW processing",
+     "Cloud RAW image processing",
+     "Playback creative filters"
+    ]
+   ],
+   [
+    "Playback 4",
+    [
+     "Resize",
+     "Cropping",
+     "HEIF→JPEG conversion"
+    ]
+   ],
+   [
+    "Playback 5",
+    [
+     "Slide show",
+     "Set image search conditions",
+     "View from last seen",
+     "Magnification"
+    ]
+   ],
+   [
+    "Playback 6",
+    [
+     "Image jump with dial",
+     "Image jump with RATE + dial",
+     "Switch dials during playback",
+     "RATE button function"
+    ]
+   ],
+   [
+    "Playback 7",
+    [
+     "Playback information display",
+     "Highlight alert",
+     "AF point disp.",
+     "Playback grid",
+     "Movie play count",
+     "HDMI HDR output"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-07_Network_0020.html",
+  "tab": [
+   [
+    "Communication functions 1",
+    [
+     "Connect to smartphone(tablet)",
+     "Connect to Wireless Remote",
+     "Connect to EOS Utility",
+     "Upload to image.canon"
+    ]
+   ],
+   [
+    "Communication functions 2",
+    [
+     "Transfer images to FTP server",
+     "Advanced connection"
+    ]
+   ],
+   [
+    "Communication functions 3",
+    [
+     "Airplane mode",
+     "Wi-Fi settings",
+     "Bluetooth settings",
+     "Camera name",
+     "GPS device settings",
+     "Error details",
+     "Reset communication settings"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-08_Set-up_0020.html",
+  "tab": [
+   [
+    "Set-up 1",
+    [
+     "Record func+card/folder sel.",
+     "File numbering",
+     "File name",
+     "Format card",
+     "Auto rotate",
+     "Add rotate info",
+     "Date/Time/Zone"
+    ]
+   ],
+   [
+    "Set-up 2",
+    [
+     "Language",
+     "Video system",
+     "Help text size",
+     "Mode guide",
+     "Feature guide"
+    ]
+   ],
+   [
+    "Set-up 3",
+    [
+     "Beep",
+     "Volume",
+     "Headphones",
+     "Power saving"
+    ]
+   ],
+   [
+    "Set-up 4",
+    [
+     "Screen/viewfinder display",
+     "Screen brightness",
+     "Viewfinder brightness",
+     "Screen/viewfinder color tone",
+     "Fine-tune VF color tone",
+     "UI magnification",
+     "HDMI resolution"
+    ]
+   ],
+   [
+    "Set-up 5",
+    [
+     "Touch control",
+     "Multi function lock",
+     "Shutter at shutdown",
+     "Sensor cleaning",
+     "Choose USB connection app",
+     "Manage password",
+     "Show log"
+    ]
+   ],
+   [
+    "Set-up 6",
+    [
+     "Reset camera",
+     "Custom shooting mode (C1-C3)",
+     "Battery info.",
+     "Copyright information",
+     "Manual/software URL",
+     "Certification Logo Display",
+     "Firmware"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-09_Custom_0020.html",
+  "tab": [
+   [
+    "Custom Functions 1",
+    [
+     "Exposure level increments",
+     "ISO speed setting increments",
+     "Speed from metering/ISO Auto",
+     "Bracketing auto cancel",
+     "Bracketing sequence",
+     "Number of bracketed shots",
+     "Safety shift"
+    ]
+   ],
+   [
+    "Custom Functions 2",
+    [
+     "Same expo. for new aperture",
+     "AE lock meter. mode after focus",
+     "Set shutter speed range",
+     "Set aperture range"
+    ]
+   ],
+   [
+    "Custom Functions 3",
+    [
+     "Dial direction to set Tv/Av",
+     "Control ring direction to set Tv/Av",
+     "Switch dials when shooting",
+     "Customize buttons",
+     "Customize dials",
+     "Clear customized settings"
+    ]
+   ],
+   [
+    "Custom Functions 4",
+    [
+     "Add cropping information",
+     "Audio compression",
+     "Default Erase option",
+     "Release shutter w/o lens",
+     "Retract lens on power off",
+     "Add IPTC information"
+    ]
+   ],
+   [
+    "Custom Functions 5",
+    [
+     "Clear all Custom Func. (C.Fn)"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-09_Custom_0040.html",
+  "tab": [
+   [
+    "My Menu",
+    [
+     "Add My Menu tab",
+     "Delete all My Menu tabs",
+     "Delete all items",
+     "Menu display"
+    ]
+   ]
+  ]
+ }
+]
+</script><script>const $=id=>document.getElementById(id),q=$('q');
+let base,model,menus;
+const names=['Shooting','Autofocus','Playback','Wireless','Set-up','Custom Functions','My Menu'],colors=['#d53530','#9c3799','#206ec3','#94621f','#b37a00','#c55515','#18834e'];
+const icons=['M2 7h5l2-3h6l2 3h5v13H2z M16 13a4 4 0 1 0-8 0 4 4 0 0 0 8 0','', 'M2 4h20v16H2z M10 8l6 4-6 4z','M2 8Q12-1 22 8M5 12Q12 5 19 12M8 16Q12 12 16 16M12 20v-1','M15 3a6 6 0 0 0-7 8L2 18l4 4 7-7a6 6 0 0 0 8-7l-4 4-5-5z','M3 6h5m4 0h9M3 12h10m4 0h4M3 18h5m4 0h9M9 4v4h2V4zM14 10v4h2v-4zM9 16v4h2v-4z','M12 2l3 7 7 .6-5 5 1.5 7L12 18l-6.5 3.6 1.5-7-5-5L9 9z','M2 5h13v14H2z M15 10l7-4v12l-7-4z'];
+const icon=i=>i===1?'AF':'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[i]+'"/></svg>';
+let movie=0,group=0,page=0,current,rows,results;
+const tasks=[
+['Expo. simulation','Disable exposure simulation','dark black screen viewfinder live view studio flash strobes lights bright preview see model turn off','Disable','For studio flash, this keeps the preview bright without changing the recorded exposure.'],
+['Expo. simulation','Preview the final exposure','enable turn on simulate brightness see exposure changes','Enable'],
+['Shutter mode','Silent shooting','quiet sound noise wedding silent shutter electronic mute','Electronic','Flash is unavailable. Fast movement can distort and artificial lighting can cause bands.'],
+['Shutter mode','Use the mechanical shutter','flash strobes wont fire sync mechanical disable silent','Mechanical','Check that flash firing is enabled under External Speedlite control.'],
+['Shutter mode','Electronic first curtain','efcs first curtain','Elec. 1st-curtain'],
+['Customize buttons','Back-button focus','bbf back button autofocus af on separate focus shutter stop half press focusing','Shutter half-press → Metering start|AF-ON → Metering and AF start','Half-press should meter only. Hold AF-ON to focus.',0],
+['Eye detection','Eye AF for people','track eyes faces portraits human model eye autofocus tracking','Enable','Use Servo AF for moving subjects.',null,'AF method → Face + Tracking|Subject to detect → People'],
+['Eye detection','Animal eye AF','pets cats dogs birds wildlife animal eyes tracking','Enable','Use Face + Tracking for eye detection.',null,'AF method → Face + Tracking|Subject to detect → Animals'],
+['AF operation','Continuous subject tracking','moving action sports follow servo autofocus','Servo AF'],
+['AF operation','Lock focus for a still subject','one shot single focus','One-Shot AF'],
+['MF peaking settings','Show focus peaking','manual focus colored edges red highlights peaking','Peaking → On','Switch the lens to manual focus.'],
+['Record func+card/folder sel.','RAW + JPEG on separate cards','split raw jpg jpeg cfexpress sd different cards separate slots','Stills/movie separate → Disable|Still photo Rec options → Rec. separately|Shooting 1 → Image quality|Card 1 → RAW only|Card 2 → JPEG only','Insert both cards. Select each card with SET before assigning quality. Reverse the assignments if needed.',0],
+['Record func+card/folder sel.','Back up to both cards','dual write duplicate redundant backup mirror same files two cards simultaneous','Stills/movie separate → Disable|Still photo Rec options → Rec. to multiple','Check free space on both cards. Shooting stops when either fills.',0],
+['Record func+card/folder sel.','Switch cards when full','overflow automatically next card','Stills/movie separate → Disable|Still photo Rec options → Auto switch card','This fills one card at a time.',0],
+['Record func+card/folder sel.','Choose the recording card','slot sd cfexpress select card save destination','Stills/movie separate → Disable|Still photo Rec options → Standard|Still photo Record/play → Select card', '',0],
+['Image quality','RAW + JPEG on one card','raw jpg jpeg together same card both formats','Select RAW and a JPEG size → SET','For a single destination use Standard recording.',0],
+['Image quality','Shoot RAW only','uncompressed cr3 raw files only no jpeg','RAW → JPEG off (–) → SET'],
+['Image quality','Shoot compressed RAW','craw c raw compressed smaller files','C-RAW → SET'],
+['Power saving','Keep the camera awake','sleep sleeping tether tethering capture one shutting down timeout stay awake auto power off disable','Auto power off → Disable','Turn Eco mode off first. Display off has a separate timer.'],
+['Power saving','Change the screen timeout','display shuts off lcd longer monitor timeout','Display off → Choose a duration','Check that Eco mode is off.'],
+['Airplane mode','Disconnect wireless for USB tethering','usb cable computer laptop capture one tether not connecting wifi disconnect','On','An active Wi-Fi connection blocks USB communication. Reconnect the data cable and check your tethering software.'],
+['Release shutter without card','Prevent shooting without a card','no card stop firing empty slot disable','Disable'],
+['Release shutter without card','Shoot without a card','tether without card allow no card enable','Enable','The camera cannot save locally without a card. Verify the file arrives on the computer.'],
+['Highlight alert','Show blown highlights','blinkies clipping overexposure flashing whites playback','Enable'],
+['Shooting info. disp.','Show a composition grid','level lines rule thirds overlay grid','Grid display → Choose a pattern'],
+['Shooting info. disp.','Change the live histogram','rgb brightness histogram live','Histogram disp → Select type and size'],
+['Anti-flicker shoot.','Reduce flicker','banding fluorescent lights led flickering stripes','Enable','Use a mechanical or electronic first-curtain shutter. Some LED frequencies still produce bands.'],
+['Expo.comp./AEB','Bracket exposures','hdr aeb architecture real estate multiple exposures different brightness','Turn the main dial to spread the markers → SET','For more frames, use Custom Functions 1 → Number of bracketed shots.'],
+['Focus bracketing','Capture a focus stack','stacking macro product focus bracket','Focus bracketing → Enable|Set number of shots and focus increment|Focus at the nearest point → Shoot','Combine the frames in stacking software.'],
+['Interval timer','Shoot at intervals','timelapse time lapse stills repeat automatically intervalometer','Enable → INFO|Set interval and shot count → OK|Press the shutter to start'],
+['White balance','Set Kelvin manually','temperature kelvin k wb white balance manual','Select K → Turn main dial → SET'],
+['Color space','Use Adobe RGB','adobe rgb gamut','Adobe RGB'],
+['Beep','Mute the focus beep','turn off beeping sound noise autofocus','Disable'],
+['Image review','Stop automatic image review','disable playback after shot preview photo pops up','Review duration → Off'],
+['File name','Change the filename prefix','rename prefix naming convention custom file names','Change User setting 1 → Enter four characters|File name → User setting 1'],
+['File numbering','Keep continuous numbering','sequential counter continue numbering','Continuous'],
+['Custom shooting mode (C1-C3)','Save a custom mode','preset register c1 c2 c3 save settings','Register settings → Choose C1, C2 or C3 → OK','This replaces the settings in that slot.'],
+['Save/load cam settings on card','Save camera settings to a card','clone backup transfer bodies copy camera settings','Save to card'],
+['Add My Menu tab','Build a favorites menu','favorite shortcuts frequently used quick access','OK → Configure|Select items to register → Choose setting → OK'],
+['Zebra settings','Show zebras','video clipping exposure stripes highlights','Zebra → On','Set a zebra level for your recording profile.'],
+['Canon Log settings','Record in Canon Log','flat profile clog c log color grading movie','Canon Log → On → Choose a supported Log profile'],
+['Movie rec quality','Record slow motion','high frame rate 120fps 120p slowmo 100fps','High Frame Rate → Enable','High frame rate recording has no audio.'],
+['Movie rec quality','Choose movie resolution','4k 8k video fps 24p 60p resolution codec','Movie rec. size → Choose size and frame rate','Available frame rates depend on Set-up 2 → Video system.'],
+['Sound recording','Set microphone gain','mic levels audio manual volume','Sound rec. → Manual|Rec. level → Adjust while watching meters'],
+['Movie Servo AF','Continuous movie autofocus','video keep focusing follow moving subject','Enable'],
+['Time-lapse movie','Make a time-lapse movie','timelapse interval video','Time-lapse → Select resolution|Set interval and number of shots'],
+['Wi-Fi/Bluetooth connection','Connect a phone','smartphone pair ios iphone android app camera connect wireless','Connect to smartphone → Add a device to connect to','Open Canon Camera Connect on the phone and follow the pairing prompts.']
+];
+const aliases={'Format card':'erase wipe sd cfexpress reformat','File numbering':'reset counter sequence','File name':'prefix rename','AF method':'zone spot single point focus area','Screen/viewfinder display':'evf lcd switch monitor proximity sensor','IS (Image Stabilizer) mode':'ibis stabilization shake','Firmware':'update version','Video system':'pal ntsc europe usa','Sensor cleaning':'clean dust','Playback information display':'histogram rgb','Shooting info. disp.':'electronic level horizon overlays','External Speedlite control':'flash settings high speed sync hss','Image transfer':'ftp send','Touch control':'touchscreen','Customize dials':'remap wheel controls','Reset camera':'factory defaults','Subject to detect':'cars vehicles motorsport','Movie rec quality':'video resolution fps','Image quality':'jpeg jpg raw','ISO speed settings':'auto iso minimum shutter speed limit','Record func+card/folder sel.':'folder card slot destination','Customize buttons':'assign remap shortcut'};
+
+const norm=s=>s.toLowerCase().replace(/wi-fi/g,'wifi').replace(/[^a-z0-9]+/g,' ').trim();
+const words=s=>[...new Set(norm(s).split(' ').filter(w=>w&&!('a an am i im the it my want need to how do can you make on for in is at of what with me when camera r5 canon change set get turn where find enable please'.split(' ').includes(w))).map(w=>w.replace(/ies$/,'y').replace(/s$/,'')))];
+function sections(){if(model.sony||model.fuji)return menus.map((_,i)=>i);return [movie,2+movie,4,5,6,7,8,...(model.controls?[9]:[])]}
+function pages(idx){return menus[idx].tab.filter((_,p)=>!model.controls||idx!==7||p>1||p===movie)}
+function tabIcon(g){if(model.fuji)return menus[g].badge;if(model.sony)return ['▦',icon(0),'±','AF',icon(2),icon(3),icon(4),icon(6)][g];return model.controls&&g===6?'C.Fn':icon(model.controls&&g===7?6:g)}
+function tabColor(g){if(model.fuji)return ["#b93136","#923782","#2366a0","#aa6413","#49505b","#205eb8","#a56800","#11775d"][g];if(model.sony)return ['#67686a','#bf2946','#b32671','#7341b1','#205eb8','#11775d','#a56800','#65656d'][g];return model.controls&&g===5?'#85562d':colors[model.controls&&g>5?g-1:g]}
+function build(){
+ if(model.fuji){menus=gfxMenus(movie);names.splice(0,names.length,...menus.map(t=>t.name))}else if(model.sony)menus=sonyMenus(movie);
+ rows=[];
+ sections().forEach((idx,g)=>pages(idx).forEach(([tab,items],p)=>items.forEach(name=>{
+ let r={idx,g,p,tab,name,title:name,keys:aliases[name]||''};
+ if(model.fuji)r.keys=({'FORMAT':'erase card wipe reformat sd cfexpress','IS MODE':'ibis image stabilization','FUNCTION (Fn) SETTING':'custom buttons assign remap','FIRMWARE UPDATE':'version','WHITE BALANCE':'kelvin temperature wb','FILM SIMULATION':'provia velvia astia eterna reala ace classic negative','FRAME NO.':'numbering counter','SUB MONITOR SETTING':'top lcd display','AF MODE':'zone point wide tracking','PHOTOMETRY':'metering','VIEW MODE SETTING':'finder lcd monitor evf eye sensor'})[name]||'';
+ if(name==='AF area')r.keys=aliases['AF method'];rows.push(r);
+ if(model.sony){r.keys=({...aliases,'Format':'erase wipe card sd cfexpress','Subject Recog in AF':'eye detection face focus','AF w/ Shutter':'back button autofocus','SteadyShot':'ibis stabilizer shake','Version':'firmware update','Custom Key/Dial Set. (stills)':'remap buttons customize','Image Quality Settings: File Format':'raw arw jpg jpeg image quality','Focus Area':'spot zone tracking wide'})[name]||'';if(g===0)return;}
+ model.tasks.filter(t=>t[0]===name&&(t[5]==null||movie===t[5])).forEach(([,title,keys,after,tip,m,before])=>rows.push({...r,title,keys,after,tip,before}));
+ })));
+}
+function rank(s){
+ let tokens=words(s),phrase=norm(s);
+ const wireless=/wireless|wi fi|wifi|cable free/.test(phrase)&&/tether|capture one|c1|pair|computer/.test(phrase);
+ if(wireless&&!model.wireless)return [];
+ if(!model.controls&&/eye control|action priority|blackout free|in camera upscaling/.test(phrase))return [];
+ if(model.manual==='C012'&&/\b(8k|cfexpress)\b/.test(norm(s)))return [];
+ if(model.manual==='C003'&&/\b(raw burst|pre shooting|pre recording|false colou?r|usb connection app|webcam)\b/.test(norm(s)))return [];
+ if(movie&&/\b(silent shooting|silent shutter|exposure simulation|raw burst|focus bracketing|back button focus)\b/.test(norm(s)))return [];
+ if(!movie&&/\b(false colou?r|pre recording|zebras?|slow motion|canon log)\b/.test(norm(s)))return [];
+ let priorities=[
+ [/\b(dogs?|cats?|wildlife|birds?|pets?|animals?)\b/,'Animal eye AF'],
+ [/\bfalse colou?r\b/,'Show false color'],
+ [/pre recording|pre record video/,'Pre-record video'],
+ [/raw burst|pre shooting/,'Pre-shoot in RAW'],
+ [/both cards|dual cards|two cards|backup card/,'Back up to both cards'],
+ [/separate cards|split raw|raw.*(sd|jpeg|jpg).*separate/,'RAW + JPEG on separate cards'],
+ [/sleep|stay awake|auto power off|shutting down/,'Keep the camera awake'],
+ [/exposure sim|expo sim/,/turn on|enable|activate/.test(norm(s))?'Preview the final exposure':'Disable exposure simulation'],
+ [/silent|quiet/,/disable|turn off|mechanical/.test(norm(s))?'Use the mechanical shutter':'Silent shooting'],
+ [/tether|capture one|usb(?!.*(?:webcam|stream|video call))/,model.usb]
+ ];
+ if(/(without|no) (a )?card/.test(norm(s)))priorities.unshift([/card/,/prevent|disable|stop/.test(norm(s))?'Prevent shooting without a card':'Shoot without a card']);
+ if(/raw/.test(norm(s))&&/jpe?g/.test(norm(s))&&/separate|split|sd|each|different/.test(norm(s)))priorities.unshift([/raw/,'RAW + JPEG on separate cards']);
+ if(/webcam|video call|streaming/.test(norm(s)))priorities.unshift([/.*/,'Use as a webcam']);
+ if(/led.*band|band.*led/.test(norm(s)))priorities.unshift([/.*/,'Reduce LED banding']);
+ if(model.wireless){
+ if(phrase==='image quality')priorities.unshift([/.*/,'Img type/size']);
+ if(/blackout free/.test(phrase))priorities.unshift([/.*/,'Enable blackout-free display']);
+ if(model.sony){
+ if(/auto review|automatic image review/.test(phrase)&&/off|disable|stop/.test(phrase))priorities.unshift([/.*/,'Stop automatic image review']);
+ if(/pixel shift|pixelshift|240mp/.test(phrase))priorities.unshift([/.*/,'Pixel Shift Multi Shooting']);
+ if(/s log|slog/.test(phrase))priorities.unshift([/.*/,'Record in S-Log3']);
+ if(/(tether|mac|computer|laptop|capture one|pc ).*(card|local)|card.*(tether|mac|computer|laptop|capture one)/.test(phrase))priorities.unshift([/.*/,'Save to computer and card']);
+ if(/8k|4k/.test(phrase))priorities.unshift([/.*/,'Choose movie resolution']);
+ if(/silent mode|silent shooting/.test(phrase)&&!/disable|turn off/.test(phrase))priorities.unshift([/.*/,'Silent shooting']);
+ if(/canon log|raw burst|pre continuous|false colou?r/.test(phrase))return [];
+ }
+ if(model.fuji){
+ if(/focus stack|focus bracket|focus bkt/.test(phrase))priorities.unshift([/.*/,'Capture a focus stack']);
+ if(/pixel shift|pixelshift|400mp/.test(phrase))priorities.unshift([/.*/,'Pixel Shift Multi Shooting']);
+ if(/16 ?bit/.test(phrase))priorities.unshift([/.*/,'Shoot 16-bit RAW']);
+ if(/f log|flog/.test(phrase))priorities.unshift([/.*/,'Record in F-Log2']);
+ if(/4k|8k/.test(phrase))priorities.unshift([/.*/,'Choose movie resolution']);
+ if(/auto review|image review/.test(phrase))priorities.unshift([/.*/,'Stop automatic image review']);
+ if(/eye af|eye focus/.test(phrase)&&!/animal|dog|cat|bird/.test(phrase))priorities.unshift([/.*/,'Eye AF for people']);
+ if(/35 ?mm/.test(phrase))priorities.unshift([/.*/,'Use a 35mm crop']);
+ if(/slog|s log|canon log|pre continuous|raw burst/.test(phrase))return [];
+ }
+ if(wireless)priorities.unshift([/.*/,wirelessTitle]);
+ if(/eye control|calibrat|gaze/.test(phrase))priorities.unshift([/.*/,/disable|turn off/.test(phrase)?'Turn off Eye Control':'Calibrate Eye Control']);
+ if(/pre cont|pre capt|pre shoot|raw burst/.test(phrase))priorities.unshift([/.*/,'Pre-continuous shooting']);
+ if(/action priority|basketball|soccer|volleyball/.test(phrase))priorities.unshift([/.*/,'Action Priority for sports']);
+ if(/canon log|clog|c log/.test(phrase))priorities.unshift([/.*/,'Record in Canon Log']);
+ }
+ let preferred=priorities.find(([re])=>re.test(norm(s)))?.[1];
+ return rows.map(r=>{
+ let title=words(r.title),k=words(r.keys),n=words(r.name);
+ let score=tokens.reduce((sum,w)=>sum+(title.includes(w)?6:k.includes(w)?4:n.includes(w)?2:w.length>2&&[...title,...k].some(t=>t.startsWith(w))?1:0),0);
+ if(r.title===preferred)score+=110;
+ if(norm(s)&&norm(r.title)===norm(s))score+=100;
+ if(model.sony&&r.g===0)score*=0.62;
+ return {r,score}
+ }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).map(x=>x.r)
+}
+function show(r,jump=false){
+ current=r;let el=$('flow');if(!r){el.innerHTML='<h3>No matching path</h3>Try a shorter phrase or switch between Stills and Movie.';$('guide').href=$('manual').href;return}
+ group=r.g;page=r.p;
+ if(model.wireless&&r.title===wirelessTitle){el.innerHTML='<h3>'+wirelessTitle+'</h3><button class="openWifi" id="openWifi">Open the pairing guide →</button>';$('guide').href=model.fuji?gfxWifiURL:model.sony?sonyWifiURL:wirelessURL;if(jump)setView(true,true);return}
+ let steps=['Press MENU',...(model.sony?[names[r.g],r.tab]:[r.tab]),...(r.before?r.before.split('|'):[]),...(model.sony&&r.name===r.tab&&!r.after?[]:r.name.split(': ')),...(r.after?r.after.split('|'):[])];
+ if(model.fuji){
+ steps[0]='Press MENU/OK';
+ if(names[r.g]==='PLAY BACK MENU')steps[0]='Press Playback → MENU/OK';
+ if(names[r.g]==='SET UP')steps.splice(1,0,'SET UP');
+ if(names[r.g]==='DRIVE')steps.splice(0,2,'Press DRIVE');
+ }
+ let note=r.tip||(model.sony&&!r.after&&r.g===0?'Main shows a summary of your shooting settings. Some values are read-only.':'')||(/^FORMAT$|ERASE|RESET|^Format$|Format card|Erase images|Delete|Reset |Setting Reset|Clear all/.test(r.name)?'Check the target and back up anything you need before confirming.':r.after?'':model.fuji?'Press MENU/OK to view the available options.':model.sony?'Press the center of the control wheel to open this item.':'This path locates the setting. Press SET to see its available options.');
+ el.innerHTML='<h3>'+r.title+'</h3>'+steps.map((s,i)=>'<div class="step '+(i===steps.length-1?'last':'')+'" style="'+(i===1?'color:'+tabColor(group):'')+'"><i>'+(i+1)+'</i>'+(i===1?tabIcon(group)+' ':'')+s+'</div>').join('<div class="arrow">↓</div>')+(note?'<div class="tip"><b>On set</b> · '+note+'</div>':'');
+ if(!r.after){
+ let options=rows.filter(x=>x.name===r.name&&x.after&&x.g===r.g);
+ if(options.length)el.innerHTML+='<div class="chips" style="max-width:490px;margin:12px auto">'+options.map(x=>'<button data-r="'+rows.indexOf(x)+'">'+x.title+'</button>').join('')+'</div>';
+ }
+ $('guide').href=model.fuji?gfxGuide(r):model.sony?sonyGuide(r):base+menus[r.idx].url;
+ if(jump&&matchMedia('(max-width:800px)').matches)$('path').scrollIntoView();
+}
+function paint(){
+ let search=q.value.trim(),list=$('list'),scroll=list.scrollTop;
+ $('clear').hidden=!search;$('tabs').style.display=search?'none':'flex';
+ $('label').textContent=search?'Matches ('+results.length+')':'Browse menus';
+ $('tabs').innerHTML=names.map((name,i)=>'<button title="'+name+'" aria-label="'+name+'" aria-pressed="'+(i===group)+'" style="--c:'+tabColor(i)+'" data-g="'+i+'">'+tabIcon(i)+'</button>').join('');
+ let button=(r,cl)=>'<button class="'+cl+(current&&current.g===r.g&&current.p===r.p&&current.name===r.name&&(cl==='item'||current===r)?' active':'')+'" data-r="'+rows.indexOf(r)+'" style="--c:'+tabColor(r.g)+'"><div>'+(cl==='result'?'<small>'+(model.sony?names[r.g]+' · ':'')+r.tab+'</small>'+r.title:r.name)+'</div><span>›</span></button>';
+ if(search)list.innerHTML=results.map(r=>button(r,'result')).join('')||'<div class="empty">No matches in '+(movie?'Movie':'Stills')+'. Try another mode or use fewer words.</div>';
+ else {
+ let idx=sections()[group];
+ list.innerHTML=(model.sony||model.fuji?'<div class="tagline" style="padding-left:21px">'+names[group]+'</div>':'')+pages(idx).map(([name],p)=>'<button class="page" aria-expanded="'+(page===p)+'" data-p="'+p+'" style="--c:'+tabColor(group)+'"><b>'+String(p+1).padStart(2,'0')+'</b>'+name+'<span>'+(page===p?'−':'+')+'</span></button>'+(p===page?rows.filter(r=>r.g===group&&r.p===p&&!r.after).map(r=>button(r,'item')).join(''):'')).join('');
+ }
+ list.scrollTop=scroll;
+}
+function search(jump=false){results=rank(q.value);if(q.value.trim())show(results[0],jump);else if(!current)show(rows[0]);paint();$('list').scrollTop=0}
+function init(m,previous=null){
+ movie=m;build();$('mode').innerHTML=['Stills','Movie'].map((s,i)=>'<button aria-pressed="'+(i===m)+'" data-m="'+i+'">'+icon(i?7:0)+s+'</button>').join('');
+ $('chips').innerHTML=(m?['Show zebras','Record slow motion','Set microphone gain','Eye AF for people']:['Silent shooting','Back-button focus',model.sony||model.fuji?'Pixel Shift':'Dual cards','Eye AF for people']).map(s=>'<button data-s="'+s+'">'+s+'</button>').join('');
+ if(q.value.trim())search();else{show(rows.find(r=>r.title===previous?.title)||rows.find(r=>r.name===previous?.name&&!r.after)||rows.find(r=>r.title===(m?'Show zebras':'Silent shooting')));paint();$('list').scrollTop=0}
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return;let {g,p,r,s,m}=b.dataset;
+ if(b.id==='openWifi'||b.id==='wirelessTab'){setView(true,true);return}
+ if(b.id==='indexTab'){setView(false);return}
+ if(m!=null){setView(false);init(+m)}
+ if(g!=null){group=+g;page=0;show(rows.find(x=>x.g===group));paint();$('list').scrollTop=0}
+ if(p!=null){page=page===+p?-1:+p;paint();let a=$('list'),t=a.querySelector('[data-p="'+p+'"]');a.scrollTop+=t.getBoundingClientRect().top-a.getBoundingClientRect().top}
+ if(r!=null){let x=rows[r];show(x,true);paint()}
+ if(s){setView(false);q.value=s;search(true)}
+ if(b.id==='clear'){q.value='';search();q.focus()}
+ if(b.id==='back')$('browse').scrollIntoView()
+});
+q.oninput=()=>{setView(false);search()};q.form.onsubmit=e=>{e.preventDefault();setView(false);if(q.value.trim()){q.blur();search(true)}else q.focus()};
+</script><script>// Each model owns its tab index, guide and task variants.
+const changes={
+ 'Disable exposure simulation':{name:'Display simulation',keys:'display simulation'},
+ 'Preview the final exposure':{name:'Display simulation',after:'Exposure'},
+ 'Silent shooting':{name:'Silent shutter function',after:'On',tip:'This sets the shutter to Electronic and disables flash and the AF-assist beam.'},
+ 'Use the mechanical shutter':{before:'Silent shutter function → Off'},
+ 'Electronic first curtain':{before:'Silent shutter function → Off'},
+ 'Eye AF for people':{before:'AF area → Whole area AF|Subject to detect → People',after:'Auto'},
+ 'Animal eye AF':{before:'AF area → Whole area AF|Subject to detect → Animals',after:'Auto',tip:'For pets and birds, start with the entire animal visible in the frame.'},
+ 'Keep the camera awake':{tip:'Screen off and Viewfinder off each have their own timer.'},
+ 'Change the screen timeout':{after:'Screen off → Choose a duration',tip:'Use Screen dimmer to change when the screen dims.'},
+ 'Disconnect wireless for USB tethering':{name:'Choose USB connection app',title:'Set up USB tethering',keys:'tethering remote control import',after:'Photo Import/Remote Control',tip:'Disconnect active Wi-Fi and disable RAW burst mode in Shooting 6 before connecting the camera with a USB data cable.'},
+ 'Capture a focus stack':{after:'Focus bracketing → Enable|Set number of shots and focus increment|Depth composite → Enable|Focus on the nearest detail and shoot',keys:'depth composite in camera',tip:'The camera saves the stacked image and the source frames. Disable Depth composite to stack later.'},
+ 'Connect a phone':{name:'Connect to smartphone(tablet)',after:'Add a device to connect to'},
+ 'Record slow motion':{name:'High Frame Rate',after:'Enable → Choose a frame rate',keys:'180fps 150fps 180p'},
+ 'Choose movie resolution':{name:'Movie rec. size',after:'Select resolution and frame rate'},
+ 'Make a time-lapse movie':{after:'Time-lapse → Enable|Choose interval, shot count and movie size'},
+ 'Record in Canon Log':{after:'Canon Log → On (Canon Log 3)'},
+ 'Set microphone gain':{mode:1},
+ 'Continuous movie autofocus':{mode:1}
+};
+const extra=[
+ ['RAW burst mode','Pre-shoot in RAW','pre capture preshooting pre shooting burst before shutter half second action','RAW burst mode → Enable|Pre-shooting → Enable|Half-press, then press fully','The roll can include up to half a second before the full press. Disable RAW burst before tethering.',0],
+ ['Drive mode','Shoot a fast burst','high speed continuous drive burst h+ sports','High-speed continuous shooting +','Hold down the shutter to keep shooting.',0],
+ ['Drive mode','Use a self-timer','delay timer tripod 2 seconds 10 seconds','Choose the 2 or 10 second self-timer','',0],
+ ['HF anti-flicker shooting','Reduce LED banding','high frequency flicker stripes led lighting bands','HF anti-flicker shooting → Enable|Set a starting shutter speed|Auto detecting → OK|Switch to the suggested speed','Start in Tv or M. Check a test frame under the actual lights.',0],
+ ['Subject to detect','Track vehicles','cars racing trains planes motorsport autofocus tracking','Vehicles'],
+ ['Choose USB connection app','Use as a webcam','usb video calls streaming zoom webcam uvc','Video calls/streaming','Connect the cable after selecting this option, then open the video app.'],
+ ['False color set.','Show false color','exposure map false colour monitoring','False color → On','',1],
+ ['Pre-recording set.','Pre-record video','pre roll preroll buffer pre recording movie before record','Pre-recording → On|Recording time → Choose duration','',1],
+ ['Shutter mode','Electronic shutter','electronic shutter speed','Electronic','Use Silent shutter function if you also want to mute sounds.',0]
+];
+const r6Tasks=tasks.map(([name,title,keys,after,tip,mode,before])=>{
+ const v=changes[title]||{};
+ return [v.name||name,v.title||title,(keys+' '+(v.keys||'')).replace(/cfexpress|8k/g,''),v.after||after,v.tip??tip,v.mode??mode,v.before||before];
+}).concat(extra);
+const baseModels={
+ r5:{name:'Canon EOS R5',mark:'MK I',manual:'C003',menus:r5Menus,tasks,network:'Wireless',usb:'Disconnect wireless for USB tethering'},
+ r6ii:{name:'Canon EOS R6',mark:'MK II',manual:'C012',menus:r6Menus,tasks:r6Tasks,network:'Communication functions',usb:'Set up USB tethering',firmware:'1.7.0+'}
+};
+</script><script>const r5iiMenus=[
+ {
+  "url": "UG-03_Shooting-1_0020.html",
+  "tab": [
+   [
+    "Shooting 1 · Image quality/size",
+    [
+     "JPEG/HEIF quality",
+     "Img type/size",
+     "Dual Pixel RAW",
+     "Cropping/aspect ratio"
+    ]
+   ],
+   [
+    "Shooting 2 · Exposure",
+    [
+     "Expo.comp./AEB",
+     "ISO speed settings",
+     "Anti-flicker shoot.",
+     "HF anti-flicker shooting",
+     "External Speedlite control",
+     "Metering mode",
+     "Detect priority AE while AF"
+    ]
+   ],
+   [
+    "Shooting 3 · Color/tone/Dynamic range",
+    [
+     "Picture Style",
+     "Color space",
+     "Clarity",
+     "HDR shooting (PQ)",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority"
+    ]
+   ],
+   [
+    "Shooting 4 · White balance/Quality correction",
+    [
+     "White balance",
+     "Set Custom WB",
+     "WB Shift/Bkt.",
+     "Lens aberration correction",
+     "Long exp. noise reduction",
+     "High ISO speed NR",
+     "Dust Delete Data"
+    ]
+   ],
+   [
+    "Shooting 5 · Various shooting",
+    [
+     "Multiple exposure",
+     "Focus bracketing"
+    ]
+   ],
+   [
+    "Shooting 6 · Shutter control",
+    [
+     "Drive mode",
+     "Pre-cont. shooting",
+     "Interval timer",
+     "Bulb timer",
+     "Silent shutter function",
+     "Shutter mode",
+     "Release shutter without card"
+    ]
+   ],
+   [
+    "Shooting 7 · Assist shooting",
+    [
+     "IS (Image Stabilizer) mode",
+     "Customize Quick Controls",
+     "Metering timer"
+    ]
+   ],
+   [
+    "Shooting 8 · Assist shooting",
+    [
+     "Image review",
+     "High speed display",
+     "Blackout-free display",
+     "Display simulation",
+     "OVF sim. view assist",
+     "HDR/C.Log View Assist."
+    ]
+   ],
+   [
+    "Shooting 9 · Assist shooting",
+    [
+     "Shooting info. disp.",
+     "Display frame rate set.",
+     "VF display format",
+     "Reverse display",
+     "Auto pwr off temp."
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-03_Shooting-2_0020.html",
+  "tab": [
+   [
+    "Shooting 1 · Image quality/size",
+    [
+     "Movie rec. size",
+     "High Frame Rate",
+     "Main rec. format",
+     "Movie cropping",
+     "Dual shooting (still&movie)"
+    ]
+   ],
+   [
+    "Shooting 2 · Sound-rec. settings",
+    [
+     "Sound recording",
+     "Audio format",
+     "Audio settings",
+     "Audio Status"
+    ]
+   ],
+   [
+    "Shooting 3 · Exposure",
+    [
+     "Exposure comp.",
+     "ISO speed settings",
+     "HF anti-flicker shooting",
+     "Av 1/8-stop incr.",
+     "Auto slow shutter",
+     "Detect priority AE while AF"
+    ]
+   ],
+   [
+    "Shooting 4 · Color/tone/Dynamic range",
+    [
+     "Custom Picture",
+     "Picture Style",
+     "Clarity",
+     "HDR shooting (PQ)",
+     "HDR Movie Mode",
+     "Auto Lighting Optimizer",
+     "Highlight tone priority"
+    ]
+   ],
+   [
+    "Shooting 5 · White balance/Quality correction",
+    [
+     "White balance",
+     "Set Custom WB",
+     "WB correction",
+     "Lens aberration correction",
+     "High ISO speed NR"
+    ]
+   ],
+   [
+    "Shooting 6 · Various shooting",
+    [
+     "Pre-recording set.",
+     "Time-lapse movie"
+    ]
+   ],
+   [
+    "Shooting 7 · Shutter control/Assist shooting",
+    [
+     "Movie self-timer",
+     "Tally lamp",
+     "IS (Image Stabilizer) mode",
+     "Auto level",
+     "Customize Quick Controls",
+     "Metering timer"
+    ]
+   ],
+   [
+    "Shooting 8 · Assist shooting",
+    [
+     "Metadata",
+     "Time code",
+     "HDR/C.Log View Assist.",
+     "False color set.",
+     "Zebra settings"
+    ]
+   ],
+   [
+    "Shooting 9 · Assist shooting",
+    [
+     "Shooting info. disp.",
+     "Quick Ctrl screen",
+     "VF display format",
+     "Reverse display"
+    ]
+   ],
+   [
+    "Shooting 10 · Assist shooting/HDMI",
+    [
+     "Auto pwr off temp.",
+     "Standby: Low res.",
+     "Shutdown warning guidance",
+     "HDMI display",
+     "HDMI RAW output",
+     "HDMI output range for C. Log"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-04_AF-Drive_0020.html",
+  "tab": [
+   [
+    "AF 1 · AF operation/area",
+    [
+     "AF operation",
+     "AF area",
+     "Whole area tracking Servo AF",
+     "Focus mode"
+    ]
+   ],
+   [
+    "AF 2 · Subject detection",
+    [
+     "Subject to detect",
+     "Eye detection",
+     "Register people priority",
+     "Action Priority"
+    ]
+   ],
+   [
+    "AF 3 · Servo AF character.",
+    [
+     "Case Auto",
+     "Case Auto character.",
+     "Case Manual",
+     "Tracking sensitivity",
+     "Accel./decel. tracking",
+     "Case Special"
+    ]
+   ],
+   [
+    "AF 4 · Customize AF operation",
+    [
+     "Servo 1st image priority",
+     "One-Shot AF release prior.",
+     "Preview AF",
+     "Lens drive when AF impossible",
+     "AF-assist beam firing"
+    ]
+   ],
+   [
+    "AF 5 · Customized controls",
+    [
+     "Limit AF areas",
+     "Orientation linked AF point",
+     "Limit subject to detect",
+     "L/R eye detection"
+    ]
+   ],
+   [
+    "AF 6 · MF related",
+    [
+     "MF peaking settings",
+     "Focus guide",
+     "Lens electronic MF"
+    ]
+   ],
+   [
+    "AF 7 · Various settings",
+    [
+     "Register/recall AF-related settings",
+     "AF Setting Guide URL"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-04_AF-Drive_0030.html",
+  "tab": [
+   [
+    "AF 1 · AF operation/area",
+    [
+     "Movie Servo AF",
+     "AF area",
+     "Focus mode"
+    ]
+   ],
+   [
+    "AF 2 · Subject detection",
+    [
+     "Subject to detect",
+     "Eye detection",
+     "Register people priority",
+     "Switching tracked subjects"
+    ]
+   ],
+   [
+    "AF 3 · Servo AF character.",
+    [
+     "AF for close-up demos",
+     "Movie Servo AF speed",
+     "Movie Servo AF track sens."
+    ]
+   ],
+   [
+    "AF 4 · Customize AF operation/Customized controls",
+    [
+     "Lens drive when AF impossible",
+     "Limit AF areas",
+     "Limit subject to detect",
+     "L/R eye detection"
+    ]
+   ],
+   [
+    "AF 5 · MF related",
+    [
+     "MF peaking settings",
+     "Focus guide",
+     "Lens electronic MF"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-05_Playback_0020.html",
+  "tab": [
+   [
+    "Playback 1 · File operation",
+    [
+     "Protect images",
+     "Erase images",
+     "Rotate stills",
+     "Change mov rotate info",
+     "Rating",
+     "Protect when setting the rating"
+    ]
+   ],
+   [
+    "Playback 2 · File operation",
+    [
+     "Image copy",
+     "Print order"
+    ]
+   ],
+   [
+    "Playback 3 · Image processing",
+    [
+     "RAW image processing",
+     "In-Camera Upscaling",
+     "Resize",
+     "Cropping",
+     "HEIF→JPEG conversion"
+    ]
+   ],
+   [
+    "Playback 4 · Playback method",
+    [
+     "Slide show",
+     "VR preview",
+     "Set image search conditions",
+     "View from last seen",
+     "Magnification",
+     "Blur/Out-of-Focus image detection"
+    ]
+   ],
+   [
+    "Playback 5 · Various settings",
+    [
+     "Playback information display",
+     "Highlight alert",
+     "AF point disp.",
+     "Playback grid",
+     "Movie play count",
+     "Memo audio quality"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-06_Network_0020.html",
+  "tab": [
+   [
+    "Communication 1 · Network settings",
+    [
+     "Network settings",
+     "Airplane mode",
+     "Bluetooth settings",
+     "Camera name",
+     "Error details",
+     "MAC address"
+    ]
+   ],
+   [
+    "Communication 2 · Network function",
+    [
+     "Transfer images to FTP server",
+     "Connect to EOS Utility",
+     "Upload to image.canon",
+     "Sync time between cameras",
+     "Connect to smartphone(tablet)",
+     "Live streaming",
+     "Connect to Wireless Remote"
+    ]
+   ],
+   [
+    "Communication 3 · Network function",
+    [
+     "Camera Control API"
+    ]
+   ],
+   [
+    "Communication 4 · Various settings",
+    [
+     "GPS device settings",
+     "Choose USB connection app",
+     "Save/load comm. settings on card",
+     "Reset communication settings"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-07_Set-up_0020.html",
+  "tab": [
+   [
+    "Set-up 1 · File/card setting",
+    [
+     "Record func+card/folder sel.",
+     "File numbering",
+     "Clip Number",
+     "File name",
+     "Format card",
+     "Auto rotate",
+     "Add rotate info"
+    ]
+   ],
+   [
+    "Set-up 2 · Country/Area/Guidance/Audio settings",
+    [
+     "Date/Time/Zone",
+     "Language",
+     "System frequency",
+     "Help text size",
+     "Beep",
+     "Volume",
+     "Audio monitor"
+    ]
+   ],
+   [
+    "Set-up 3 · Customize display",
+    [
+     "Screen brightness",
+     "Viewfinder brightness",
+     "Screen/viewfinder color tone",
+     "Fine-tune VF color tone",
+     "Screen/viewfinder display",
+     "UI magnification",
+     "HDMI resolution"
+    ]
+   ],
+   [
+    "Set-up 4 · Various settings",
+    [
+     "Cooling fan settings",
+     "Shutter at shutdown",
+     "Sensor cleaning",
+     "Manage password",
+     "Power saving"
+    ]
+   ],
+   [
+    "Set-up 5 · Reset/All settings",
+    [
+     "Reset camera",
+     "Custom shooting mode (C1-C3)",
+     "Save/load cam settings on card"
+    ]
+   ],
+   [
+    "Set-up 6 · Various settings",
+    [
+     "Battery info.",
+     "Copyright information",
+     "Show log",
+     "Manual/software URL",
+     "Certification Logo Display",
+     "Firmware"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-08_Customize_0020.html",
+  "tab": [
+   [
+    "Controls 1 · Shooting",
+    [
+     "Customize buttons for shooting",
+     "Customize dials/control ring",
+     "Dial direction to set Tv/Av",
+     "Control ring direction to set Tv/Av",
+     "Switch dials when shooting",
+     "Touch Shutter",
+     "Multi function lock"
+    ]
+   ],
+   [
+    "Controls 1 · Shooting",
+    [
+     "Customize buttons for shooting",
+     "Shutter btn function for movies",
+     "Customize dials/control ring",
+     "Dial direction to set Tv/Av",
+     "Control ring direction to set Tv/Av",
+     "Switch dials when shooting",
+     "Multi function lock"
+    ]
+   ],
+   [
+    "Controls 2 · AF and rings",
+    [
+     "Touch & drag AF settings",
+     "AF area selection control",
+     "Multi-controller sensitivity – AF pt select",
+     "Focus/control ring",
+     "Focus ring rotation",
+     "RF lens MF focus ring sensitivity"
+    ]
+   ],
+   [
+    "Controls 3 · Playback",
+    [
+     "Customize buttons for playback",
+     "Image jump with dial",
+     "Image jump with RATE + dial",
+     "Switch dials during playback"
+    ]
+   ],
+   [
+    "Controls 4 · Controls and reset",
+    [
+     "Eye control",
+     "Touch control",
+     "Clear all customized controls"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-09_Custom_0020.html",
+  "tab": [
+   [
+    "Custom Functions 1 · Shooting mode/Exposure",
+    [
+     "Restrict shooting modes",
+     "Exposure level increments",
+     "ISO speed setting increments",
+     "Speed from metering/ISO Auto",
+     "Bracketing auto cancel",
+     "Bracketing sequence",
+     "Number of bracketed shots"
+    ]
+   ],
+   [
+    "Custom Functions 2 · Exposure",
+    [
+     "Safety shift",
+     "Same expo. for new aperture",
+     "AE lock meter. mode after focus",
+     "Set shutter speed range",
+     "Set aperture range",
+     "AE Microadjustment",
+     "FE Microadjustment"
+    ]
+   ],
+   [
+    "Custom Functions 3 · Drive",
+    [
+     "Continuous shooting speed",
+     "Limit continuous shot count"
+    ]
+   ],
+   [
+    "Custom Functions 4 · Various settings/Reset",
+    [
+     "Add cropping information",
+     "Default Erase option",
+     "Av setting without lens",
+     "Release shutter w/o lens",
+     "Retract lens on power off",
+     "Add IPTC information",
+     "Clear all Custom Func. (C.Fn)"
+    ]
+   ]
+  ]
+ },
+ {
+  "url": "UG-09_Custom_0040.html",
+  "tab": [
+   [
+    "My Menu",
+    [
+     "Add My Menu tab",
+     "Delete all My Menu tabs",
+     "Delete all items",
+     "Menu display"
+    ]
+   ]
+  ]
+ }
+];
+const mk2Tasks=r6Tasks.filter(t=>t[0]!=='RAW burst mode').map(([name,title,keys,after,tip,mode,before])=>{
+ if(name==='Image quality'){name='Img type/size';keys+=' image quality'}
+ if(name==='Customize buttons')name='Customize buttons for shooting';
+ if(name==='Eye detection')before=before.split('|')[1];
+ if(name==='Record func+card/folder sel.'){after=after.replace('Image quality','Img type/size');keys+=' cfexpress'}
+ if(name==='Display simulation')tip='If the option is locked, turn off Blackout-free display on this page first.';
+ if(title==='Set up USB tethering')tip='Disconnect active wireless connections before connecting the USB data cable.';
+ if(title==='Record in Canon Log'){name='Custom Picture';after='CP function → On|Select CP File → C2 (Canon Log 2) or C3 (Canon Log 3)';keys+=' clog2 clog3 log2 log3'}
+ if(title==='Set microphone gain'){name='Audio settings';after='Select the microphone|Recording mode → Manual|Rec. level → Adjust while watching the meters';tip='Set Sound recording to On first.'}
+ if(title==='Choose movie resolution'){keys+=' 8k';tip='Frame rate options depend on Set-up 2 → System frequency.'}
+ if(title==='Record slow motion'){keys='high frame rate 240fps 200fps 120fps 100fps slowmo';tip='For 239.8 or 200 fps choose 2K-D or Full HD. High frame rate clips have no sound.'}
+ if(title==='Change the filename prefix'){after='Stills → '+after;mode=0}
+ if(title==='Use the mechanical shutter')before='Silent shutter function → Off';
+ return [name,title,keys,after,tip,mode,before];
+});
+const wirelessTitle='Wireless tethering with Capture One';
+mk2Tasks.push(
+ ['Connect to EOS Utility',wirelessTitle,'wireless tethering wifi wi fi capture one c1 pairing mac network computer','Add a device to connect to'],
+ ['Eye control','Calibrate Eye Control','eye controlled autofocus focus with my gaze where i look calibration viewfinder','Calibration (CAL) → Start|Look through the viewfinder and press M-Fn|Look at each target and press M-Fn until the sequence finishes|Exit → Eye control → On','Use a separate CAL number for each user or pair of glasses. Choose Refine to add vertical calibration.'],
+ ['Eye control','Turn off Eye Control','disable eye control gaze pointer','Eye control → Off'],
+ ['Pre-cont. shooting','Pre-continuous shooting','pre shooting raw burst pre capture buffer before pressing shutter','Number of images → Choose a count|Half-press to buffer, then press fully','Choose a continuous drive mode first. This uses the electronic shutter. Leave at least 4 GB free on the card.',0,'Drive mode → Continuous shooting'],
+ ['Blackout-free display','Enable blackout-free display','blackout free viewfinder burst no black frames','On','This locks Display simulation to Exposure + DOF. Flash or anti-flicker shooting may still cause blackouts.',0],
+ ['Action Priority','Action Priority for sports','basketball volleyball soccer football athletes sports action tracking','Action Priority → Enable|Sport events → Choose your sport','First set Shooting 6 → Shutter mode → Electronic.',0,'Subject to detect → People'],
+ ['Register people priority','Prioritize a specific face','remember person register face bride groom priority people','Photograph people and register|Frame the face → Take a photo → OK|Register people priority → Enable','Photograph the person facing the camera in good light.'],
+ ['In-Camera Upscaling','Upscale a photo','larger resolution increase pixels upscaling enlarge','Select images → Choose a frame → SET|OK → Save','Use a compatible full-frame Large JPEG or HEIF. Shooting pauses during processing.'],
+ ['Dual shooting (still&movie)','Take stills while recording video','dual shooting simultaneous photos movies video together','Dual shooting (still&movie) → On|Choose drive mode → Start recording|Press the shutter fully for stills','Insert both cards before powering on. Full HD video goes to card 1 and 16:9 JPEGs to card 2.',1]
+);
+const r5ii={name:'Canon EOS R5',mark:'MK II',manual:'C017',menus:r5iiMenus,tasks:mk2Tasks,network:'Communication functions',usb:'Set up USB tethering',firmware:'1.3.0+',controls:true,wireless:true};
+</script><script>const sonyIndex=[{"name":"Main","tab":[["Main 1",[["Rec Frame Rate/ Frame Rate Settings",5],["Tv Auto/Manual Switch/Shutter Speed",5],["Av Auto/Manual Switch/Aperture",5],["ISO Auto/Manual Set/ ISO",5],["White Balance",5],["Picture Profile",5],["File Format",5],["Record Setting",5],["Gamma Display Assist",5],["Gamma Disp. Assist Typ.",5],["Proxy Recording",5],["Wind Noise Reduct.",5],["Audio Rec Level",5]]],["Main 2",[["APS-C S35 Shooting",5],["Format",5],["Recording Media",5],["File Settings",5],["Shoot Mode",5],["SteadyShot",5],["Focus Mode",5],["Focus Area",5],["Subject Recog in AF",5],["Recognition Target",5],["Remaining battery level",5]]],["Main 1",[["Shutter Speed",3],["Aperture",3],["Exposure Comp.",3],["ISO",3],["Format",3],["Image Quality Settings",3],["Aspect Ratio",3],["Rec. Media Settings",3],["Shoot Mode",3],["Drive Mode",3],["Flash Mode",3],["Flash Comp.",3],["Wireless Flash",3],["White Balance",3],["Focus Mode",3],["Focus Area",3],["Remaining battery level",3]]]]},{"name":"Shooting","tab":[["Image Quality/Rec",[["JPEG/HEIF Switch",3,"11"],["Image Quality Settings: File Format",3,"12"],["Image Quality Settings: RAW File Type",3,"13"],["Image Quality Settings: JPEG Quality",3,"14"],["Image Quality Settings: HEIF Quality",3,"14"],["Image Quality Settings: JPEG Image Size",3,"15"],["Image Quality Settings: HEIF Image Size",3,"15"],["Aspect Ratio",3,"16"],["File Format (movie)",7,"17"],["Movie Settings",7,"18"],["S&Q Settings",5,"19"],["Proxy Settings",5,"20"],["APS-C S35 Shooting",7,"21"],["Long Exposure NR",3,"22"],["High ISO NR",3,"23"],["HLG Still Image",3,"24"],["Color Space",3,"25"],["Lens Compensation",7,"26"]]],["Media",[["Format",7,"27"],["Rec. Media Settings: Recording Media (stills)",7,"28"],["Rec. Media Settings: Recording Media (movie)",7,"29"],["Rec. Media Settings: Auto Switch Media",7,"30"],["Recover Image DB",7,"31"],["Display Media Info.",7,"32"]]],["File",[["File/Folder Settings",3,"33"],["Select REC Folder",3,"34"],["Create New Folder",3,"35"],["IPTC Information",3,"36"],["Copyright Info",3,"37"],["Write Serial Number",7,"38"],["File Settings",5,"39"]]],["Shooting Mode",[["Exposure Ctrl Type",5,"40"],["Recall Camera Setting",7,"41"],["Camera Set. Memory",7,"42"],["Memory/Recall Media",7,"43"],["Reg. Custom Shoot Set",3,"44"]]],["Drive Mode",[["Drive Mode",3,"45"],["Bracket Settings",3,"46"],["Interval Shoot Func.",3,"47"],["Pixel Shift Multi Shoot.",3,"48"]]],["Shutter/Silent",[["Silent Mode Settings",7,"49"],["Shutter Type",3,"50"],["e-Front Curtain Shut.",3,"51"],["Release w/o Lens",7,"52"],["Release w/o Card",3,"53"],["Anti-flicker Set.",7,"54"]]],["Audio Recording",[["Audio Recording",5,"55"],["Audio Rec Level",5,"56"],["Audio Out Timing",5,"57"],["Wind Noise Reduct.",5,"58"],["Shoe Audio Set.",5,"59"]]],["TC/UB",[["Time Code Preset",5,"60"],["User Bit Preset",5,"60"],["Time Code Format",5,"60"],["Time Code Run",5,"60"],["Time Code Make",5,"60"],["User Bit Time Rec",5,"60"]]],["Image Stabilization",[["SteadyShot",3,"61"],["SteadyShot",5,"62"],["SteadyShot Adjust.",7,"63"],["Focal Length",7,"64"]]],["Zoom",[["Zoom",7,"65"],["Zoom Range",7,"66"],["Custom Key Z. Speed",7,"67"],["Remote Zoom Speed",7,"68"]]],["Shooting Display",[["Grid Line Display",7,"69"],["Grid Line Type",7,"70"],["Live View Display Set.",3,"71"],["Emphasized REC Display",5,"72"]]],["Marker Display",[["Marker Display",5,"73"],["Center Marker",5,"73"],["Aspect Marker",5,"73"],["Safety Zone",5,"73"],["Guideframe",5,"73"]]],["Shooting Option",[["Self-timer",5,"74"],["AutoCreateStillImage",5,"75"],["Shot Mark after still img crt",5,"76"]]]]},{"name":"Exposure/Color","tab":[["Exposure",[["BULB Timer Settings",3,"78"],["Auto Slow Shutter",5,"79"],["ISO",7,"80"],["ISO Range Limit",7,"81"],["ISO AUTO Min. SS",3,"82"],["Auto/Manual Swt. Set.",5,"83"]]],["Exposure Comp.",[["Exposure Comp.",7,"84"],["Exposure step",7,"85"],["Exposure Std. Adjust",7,"86"]]],["Metering",[["Metering Mode",7,"87"],["Face Priority in Multi Metering",7,"88"],["Spot Metering Point",7,"89"],["AEL w/ Shutter",3,"90"]]],["Flash",[["Flash Mode",3,"91"],["Flash Comp.",3,"92"],["Exp.comp.set",3,"93"],["Wireless Flash",3,"94"],["Red Eye Reduction",3,"95"],["External Flash Set.",3,"96"],["Reg. Flash Shooting Set",3,"97"]]],["White Balance",[["White Balance",7,"98"],["Priority Set in AWB",7,"99"],["Shutter AWB Lock",3,"100"],["Shockless WB",5,"101"]]],["Color/Tone",[["D-Range Optimizer",7,"102"],["Creative Look",7,"103"],["Picture Profile",7,"104"],["Soft Skin Effect",7,"105"]]],["Zebra Display",[["Zebra Display",7,"106"],["Zebra Level",7,"106"]]]]},{"name":"Focus","tab":[["AF/MF",[["Focus Mode",7,"108"],["Priority Set in AF-S",3,"109"],["Priority Set in AF-C",3,"110"],["AF Tracking Sensitivity",3,"111"],["AF Illuminator",3,"112"],["Aperture Drive in AF",3,"113"],["AF w/ Shutter",3,"114"],["Full Time DMF",3,"115"],["Pre-AF",3,"116"],["AF Transition Speed",5,"117"],["AF Subj. Shift Sensitivity",5,"118"],["AF Assist",5,"119"]]],["Focus Area",[["Focus Area",7,"120"],["Focus Area Limit",7,"121"],["Switch V/H AF Area",3,"122"],["Focus Area Color",7,"123"],["AF Area Registration",3,"124"],["Del. Regist. AF Area",3,"125"],["AF Area Auto Clear",3,"126"],["Area Disp. dur Tracking",3,"127"],["AF-C Area Display",3,"128"],["Phase Detect. Area",3,"129"],["Circ. of Focus Point",7,"130"],["AF Frame Move Amt",7,"131"]]],["Subject Recognition",[["Subject Recog in AF",7,"132"],["Recognition Target",7,"133"],["Recog Trgt Select Set",7,"134"],["Right/Left Eye Select",7,"135"],["Sbj Recog Frm Disp.",7,"136"],["Face Memory",7,"137"],["Regist. Face Priority",7,"138"]]],["Focus Assistant",[["Focus Map",5,"139"],["Auto Magnifier in MF",3,"140"],["Focus Magnifier",7,"141"],["Focus Magnif. Time",7,"142"],["Initial Focus Mag.",3,"143"],["AF in Focus Mag.",3,"144"],["Initial Focus Mag.",5,"145"]]],["Peaking Display",[["Peaking Display",7,"146"],["Peaking Level",7,"146"],["Peaking Color",7,"146"]]]]},{"name":"Playback","tab":[["Playback Target",[["Play Set of Multi. Media",7,"148"],["Disp Set of Multi Media",7,"149"],["Playback Filter Condition",7,"150"],["Image Order",7,"151"]]],["Magnification",[["Enlarge Image",7,"152"],["Enlarge Initial Mag.",7,"153"],["Enlarge Initial Position",7,"154"]]],["Selection/Memo",[["Protect",7,"155"],["Rating",7,"156"],["Rating Set(Custom Key)",7,"157"],["Clip Flag",7,"158"]]],["Delete",[["Delete",7,"159"],["Delete pressing twice",7,"160"],["Delete confirm.",7,"161"]]],["Edit",[["Crop",7,"162"],["Rotate",7,"163"],["Copy",7,"164"],["Photo Capture",7,"165"],["Create Still Image",7,"166"],["Shot Mark after still img crt",7,"167"],["JPEG/HEIF Switch",7,"168"]]],["Viewing",[["Cont. Play for Interval",7,"169"],["Play Speed for Interval",7,"170"],["Slide Show",7,"171"]]],["Playback Option",[["Image Index",7,"172"],["Display as Group",7,"173"],["Display Rotation",7,"174"],["Focus Frame Display",7,"175"],["Disp Specified Time Img.",7,"176"],["Image Jump Setting",7,"177"]]]]},{"name":"Network","tab":[["Cnct./Remote Sht.",[["Smartphone Connection",7,"180"],["Remote Shoot Function",7,"181"],["Select on Cam & Send",7,"182"],["Reset Transfer Status",7,"183"],["Cnct. while Power OFF",7,"184"],["Remote Shoot Setting",7,"185"]]],["FTP Transfer",[["FTP Transfer Func.",7,"186"]]],["Streaming",[["Network Streaming",7,"187"],["USB Streaming",7,"188"]]],["Creators' Cloud",[["Cloud Connection",7,"189"],["Cloud Information",7,"190"]]],["Wi-Fi",[["Wi-Fi Connect",7,"191"],["WPS Push",7,"192"],["Access Point Set.",7,"193"],["Wi-Fi Frequency Band",7,"194"],["Display Wi-Fi Info.",7,"195"],["SSID/PW Reset",7,"196"]]],["Bluetooth",[["Bluetooth Function",7,"197"],["Pairing",7,"197"],["Manage Paired Device",7,"197"],["Bluetooth Rmt Ctrl",7,"198"],["Disp Device Address",7,"197"]]],["Wired LAN",[["IP Address Setting",7,"199"],["Display Wired LAN Info.",7,"199"]]],["USB-LAN/Tethering",[["USB-LAN Connection",7,"200"],["USB-LAN Disconnection",7,"200"],["Tethering Connection",7,"200"],["Tethering Disconnection",7,"200"]]],["Network Option",[["Airplane Mode",7,"201"],["Edit Device Name",7,"202"],["Import Root Certificate",7,"203"],["Access Authen. Settings",7,"204"],["Access Authen. Info",7,"205"],["Security(IPsec)",7,"206"],["Wi-Fi Direct Settings",7,"207"],["Reset Network Set.",7,"208"]]]]},{"name":"Setup","tab":[["Area/Date",[["Language",7,"210"],["Area/Date/Time Setting",7,"211"],["NTSC/PAL Selector",7,"212"]]],["Reset/Save Settings",[["Setting Reset",7,"213"],["Save/Load Settings",7,"214"]]],["Operation Customize",[["Custom Key/Dial Set. (stills)",7,"215"],["Custom Key/Dial Set. (movie)",7,"215"],["Custom Key Setting",7,"215"],["Fn Menu Settings",7,"216"],["Different Set for Still/Mv",7,"217"],["DISP (Screen Disp) Set",7,"218"],["REC w/ Shutter",7,"219"],["Shot Mark with Shutter Button",7,"220"],["Zoom Ring Rotate",7,"221"]]],["Dial Customize",[["Custom Key/Dial Set. (stills)",7,"215"],["Custom Key/Dial Set. (movie)",7,"215"],["My Dial Settings",7,"222"],["Av/Tv Rotate",7,"223"],["Function Ring(Lens)",7,"224"],["Lock Operation Parts",7,"225"]]],["Touch Operation",[["Touch Operation",7,"226"],["Touch Panel/Pad",7,"227"],["Touch Panel Settings",7,"228"],["Touch Pad Settings",7,"229"],["Touch Sensitivity",7,"230"]]],["Accessibility",[["Screen Reader",7,"232"],["Enlarge Screen",7,"233"]]],["Finder/Monitor",[["Select Finder/Monitor",7,"234"],["Monitor Brightness",7,"235"],["Viewfinder Bright.",7,"236"],["Finder Color Temp.",7,"237"],["Viewfinder Magnifi.",7,"238"],["Display Quality",7,"239"],["Finder Frame Rate",7,"240"],["Monitor Flip Direction",7,"241"],["Vertical Display",7,"242"]]],["Display Option",[["TC/UB Disp. Setting",7,"243"],["Gamma Display Assist",7,"244"],["Gamma Disp. Assist Typ.",7,"245"],["Remain Shoot Display",7,"246"],["Auto Review",7,"247"]]],["Power Setting Option",[["Auto Monitor OFF",7,"248"],["Power Save Start Time",7,"249"],["Power Save by Monitor",7,"250"],["Auto Power OFF Temp.",7,"251"]]],["Sound Option",[["Volume Settings",7,"252"],["4ch Audio Monitoring",7,"253"],["Audio signals",7,"254"]]],["USB",[["USB Connection Mode",7,"255"],["USB LUN Setting",7,null],["USB Power Supply",7,null]]],["External Output",[["HDMI Resolution",7,null],["HDMI Output Settings",7,null],["HDMI Info. Display",7,null],["CTRL FOR HDMI",7,null]]],["Setup Option",[["Video Light Mode",7,null],["Anti-dust Function",7,null],["Auto Pixel Mapping",7,null],["Pixel Mapping",7,null],["Version",7,null],["Display Serial Number",7,null],["Privacy Notice",7,null],["Certification Logo",7,null]]]]},{"name":"My Menu","tab":[["My Menu Setting",[["Add Item",7,null],["Sort Item",7,null],["Delete Item",7,null],["Delete Page",7,null],["Delete All",7,null],["Display From My Menu",7,null]]]]}];
+const sonyLinks={"9":"TP1000669382.html","11":"TP0003027225.html","12":"TP0003057048.html","13":"TP0003057049.html","19":"TP0002920000.html","21":"TP0002887784.html","28":"TP0003057060.html","29":"TP0003057061.html","33":"TP0002927432.html","45":"TP0002911186.html","48":"TP0002925730.html","49":"TP0002920017.html","50":"TP0002924537.html","53":"TP0002911215.html","54":"TP0003057052.html","71":"TP0002887778.html","76":"TP1001690654.html","82":"TP0002911194.html","104":"TP0002920003.html","108":"TP0002919988.html","114":"TP0002887715.html","132":"TP1000669440.html","133":"TP1000669441.html","181":"TP0002927440.html","185":"TP0003057069.html","215":"TP0002925735.html","220":"TP1001690655.html","247":"TP0002887777.html","249":"TP0002911224.html","255":"TP0002887823.html"};
+const canonArt=$('camera').getAttribute('src');
+const sonyArt=canonArt.startsWith('data:')?'data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(decodeURIComponent(escape(atob(canonArt.split(',')[1]))).replace('>MENU<','>C3<').replace('>RATE<','>MENU<').replace('>INFO<','>Fn<').replace('>SET<','>●<').replace('>✱<','>AEL<').replace('>⊞<','>C1<').replace('#e13e32','#ed7526')))):canonArt;
+const sonyURL='https://helpguide.sony.net/ilc/2230/v1/en/';
+const sonyWifiURL='https://support.captureone.com/hc/en-us/articles/5473534946461-Sony-wireless-tethering-setup-guide';
+const sony={name:'Sony α7R',mark:'V',manual:'ILCE-7RM5',sony:true,wireless:true,usb:'Set up USB tethering',firmware:'4.00',tasks:[
+ ['Silent Mode Settings','Silent shooting','no sound electronic shutter quiet wedding noise mute','Silent Mode → On','Flash is disabled. Aperture and focus motors may still be audible.',0],
+ ['Shutter Type','Use the mechanical shutter','mechanical shutter studio flash sync strobes wont fire disable silent','Mechanical Shutter|e-Front Curtain Shut. → Off','Turn off the electronic front curtain for a fully mechanical exposure.',0,'Silent Mode Settings → Silent Mode → Off'],
+ ['Live View Display Set.','Disable exposure simulation','studio flash strobes viewfinder black dark screen bright modeling light live preview','Live View Display → Setting Effect OFF','Use this for a bright preview when exposure depends on strobes. The captured exposure is unchanged.',0],
+ ['Live View Display Set.','Preview the final exposure','enable simulate preview brightness effect','Live View Display → Setting Effect ON','',0],
+ ['AF w/ Shutter','Back-button focus','bbf back button focus separate af on half press disable autofocus','Off|Use AF-ON to focus','If AF-ON has been reassigned, restore AF On under Setup → Operation Customize → Custom Key/Dial Set. (stills).',0],
+ ['Recognition Target','Eye AF for people','human face model portrait eyes tracking','Human','Keep the subject’s face inside the focus area.',null,'Subject Recog in AF → On'],
+ ['Recognition Target','Animal eye AF','animal eyes bird dog cat wildlife pets tracking','Animal/Bird','Choose Animal or Bird for a more specific target.',null,'Subject Recog in AF → On'],
+ ['Recognition Target','Track vehicles','car train plane airplane motorsport tracking','Car/Train or Airplane','',null,'Subject Recog in AF → On'],
+ ['Focus Mode','Continuous subject tracking','moving autofocus action sports afc servo','Continuous AF','Use a tracking focus area for a moving subject.',0],
+ ['Focus Mode','Lock focus for a still subject','afs single shot one shot static','Single-shot AF','',0],
+ ['Peaking Display','Show focus peaking','manual focus edges red highlights','On','Use manual focus and set Peaking Color and Peaking Level in this group.'],
+ ['USB Connection Mode','Set up USB tethering','usb cable mac computer capture one c1 tethering wired remote pc connection','Remote Shooting|Connect a USB data cable → Select the camera in Capture One','Disconnect other remote-control software first. Verify a test frame in the session folder.'],
+ ['Remote Shoot Function',wirelessTitle,'wireless camera wifi wi fi computer capture one tethering c1 network pairing','Remote Shooting → On'],
+ ['Remote Shoot Setting','Save to computer and card','backup tethered shooting save both laptop local camera memory card','Still Img. Save Dest. → Dest.+Camera','Test that the file arrives in both locations. For RAW & JPEG, check RAW+J Save Image.',0],
+ ['Rec. Media Settings: Recording Media (stills)','Back up to both cards','dual slots backup mirror simultaneous duplicate redundant same two sd cfexpress','Simult. Recording','Insert two cards and verify the test frame on each.',0],
+ ['Rec. Media Settings: Recording Media (movie)','Back up to both cards','dual slots backup mirror simultaneous duplicate redundant same two cards','Simult. Recording','Use two cards that support your movie settings.',1],
+ ['Rec. Media Settings: Recording Media (stills)','RAW + JPEG on separate cards','split files slots raw jpg jpeg separate sd cfexpress','Sort Recording|Shooting → Image Quality/Rec → JPEG/HEIF Switch → JPEG|Image Quality Settings → File Format|Slot 1 → RAW · Slot 2 → JPEG','Reverse the assignments if needed.',0],
+ ['Rec. Media Settings: Auto Switch Media','Switch cards when full','overflow automatically switch next card','On','Use a single recording slot first.'],
+ ['Image Quality Settings: File Format','RAW + JPEG on one card','arw raw jpg jpeg both same card','RAW & JPEG','Set JPEG/HEIF Switch to JPEG first.',0],
+ ['Image Quality Settings: File Format','Shoot RAW only','arw raw only files no jpg','RAW','',0],
+ ['Image Quality Settings: RAW File Type','Lossless compressed RAW','large lossless compressed raw arw compression full resolution','Lossless Comp (L)','Select a RAW file format first.',0],
+ ['Pixel Shift Multi Shoot.','Pixel Shift Multi Shooting','pixel shift multi shot high resolution architecture still life 240mp tripod','Choose frame count and interval|Lock the camera on a tripod → Shoot|Combine the RAWs in Imaging Edge Desktop (Viewer)','Use P, A, S or M. Choose a static subject and avoid vibration.',0],
+ ['Drive Mode','Capture a focus stack','macro product focus bracketing stack depth','Focus Bracket → Choose step width and shot count|Focus on the nearest detail → Shoot','Combine the frames in stacking software.',0],
+ ['Drive Mode','Bracket exposures','aeb real estate architecture hdr exposure bracketing','Cont. Bracket → Set exposure spacing and frame count|Hold the shutter through the sequence','',0],
+ ['Drive Mode','Shoot a fast burst','continuous drive sports burst high speed','Cont. Shooting → Choose speed','',0],
+ ['Interval Shoot Func.','Shoot at intervals','time lapse timelapse intervalometer','Interval Shooting → On|Set interval and number of shots → Shoot','',0],
+ ['Anti-flicker Set.','Reduce LED banding','lines bars flickering led light stripes high frequency','Var. Shutter → On|Var. Shutter Set. → Fine-tune while watching the bands','Use a mode that lets you set shutter speed manually. Verify with a test frame.'],
+ ['Power Save Start Time','Keep the camera awake','sleep sleeping shut down timeout off power saving tether','Off','This uses more battery power.'],
+ ['Auto Review','Stop automatic image review','disable photo playback after shot preview','Off','',0],
+ ['Audio signals','Mute the focus beep','beeping noise sound off mute','Off'],
+ ['Release w/o Card','Prevent shooting without a card','no card stop firing empty slots','Disable','',0],
+ ['Release w/o Card','Shoot without a card','allow no card tether empty','Enable','Confirm the tethered file arrives before continuing.',0],
+ ['Grid Line Display','Show a composition grid','grid thirds rule overlay lines','On|Grid Line Type → Choose pattern'],
+ ['File/Folder Settings','Change the filename prefix','rename file name naming convention prefix','Set File Name → Enter three characters','This affects new files in both slots.',0],
+ ['White Balance','Set Kelvin manually','kelvin temperature wb manual','C.Temp./Filter → Set color temperature'],
+ ['Zebra Display','Show zebras','highlight clipping stripes zebra overexposed','On|Zebra Level → Choose threshold'],
+ ['Audio Rec Level','Set microphone gain','mic volume audio recording levels manual sound','Adjust while watching the meters','Turn Audio Recording on first.',1],
+ ['S&Q Settings','Record slow motion','slowmo slo mo frame rate fps slow motion','Set Rec Frame Rate for playback|Set Frame Rate above the playback rate','Turn the Still/Movie/S&Q dial to S&Q first. Sound is not recorded in S&Q.',1],
+ ['Picture Profile','Record in S-Log3','log slog slog3 s log 3 flat grading sony','PP8 for S-Gamut3.Cine or PP9 for S-Gamut3','These are factory presets. Verify the gamma if the profiles have been edited.',1],
+ ['Movie Settings','Set the movie frame rate','fps recording 24p 30p 60p video frame rate','Rec Frame Rate → Choose playback rate','Available choices depend on File Format and NTSC/PAL Selector.',1],
+ ['File Format (movie)','Choose movie resolution','4k 8k video xavc codec format','Choose a format for the desired resolution|Movie Settings → Rec Frame Rate and Record Setting','For 8K, select XAVC HS 8K.',1],
+ ['Proxy Settings','Record video proxies','proxy low resolution editing','Proxy Recording → On','',1],
+ ['Add Item','Build a favorites menu','my menu favorites shortcuts frequently used','Choose an item → Select its position']
+]};
+function sonyMenus(m){
+ return sonyIndex.map(({name,tab},g)=>({url:g?'TP1000669454.html':sonyLinks[9],tab:tab.map(([group,items])=>[group,items.filter(x=>x[1]===7||x[1]===(m?5:3)).map(x=>x[0])]).filter(t=>t[1].length)}));
+}
+function sonyGuide(r){
+ const item=sonyIndex[r.g].tab.find(x=>x[0]===r.tab)?.[1].find(x=>x[0]===r.name&&(x[1]===7||x[1]===(movie?5:3)));
+ return base+(sonyLinks[item?.[2]]||menus[r.idx].url);
+}
+Object.assign(sonyLinks,{"17":"TP0002911202.html","20":"TP0002925476.html","30":"TP0002925739.html","47":"TP0002926834.html","56":"TP0002887747.html","69":"TP0002911213.html","98":"TP0002911197.html","106":"TP0002925727.html","146":"TP0002925721.html","254":"TP0002920066.html"});
+const sonyChecks=[
+ ['Mac','Open your Capture One session','Disconnect USB. Join the dedicated shoot network and open the Camera tool.'],
+ ['α7R V','Setup → Setup Option → Version','These steps use firmware 4.00. For versions 2.00–3.01, use the earlier firmware notes alongside this checklist.'],
+ ['α7R V','Network → Network Option','On a trusted private network, set Access Authen. Settings → Access Authen. → Off for Capture One pairing. Restore authentication after the shoot.'],
+ ['α7R V','Network → Wi-Fi → Access Point Set.','Turn Wi-Fi Connect on. Join the same access point and band as the Mac. Enter the password on the camera.'],
+ ['α7R V','Network → Cnct./Remote Sht. → Remote Shoot Function','Turn Remote Shooting on. Use pairing with the Mac. Look for Pairing or Connect with Pairing, depending on firmware.'],
+ ['Capture One','Camera tool → Select camera','Choose the α7R V from the dropdown. Opening the list can refresh discovery even if it says no camera is available.'],
+ ['Test frame','Verify the file destination','Take a shot and check the session folder. If you need an on-card copy, confirm it in playback too.']
+];
+const sonyNotes='<div class="cap">Capture One Pro · Mac</div><h2>Wireless setup</h2><p>Use a private shoot network. Turning off access authentication reduces protection against other devices on the network. Avoid shared Wi-Fi.</p><h2>Also save to card</h2><p>Network → Cnct./Remote Sht. → Remote Shoot Setting → Still Img. Save Dest. → <b>Dest.+Camera</b>.</p><details><summary>Firmware 2.00–3.01</summary><p>Use the earlier PC Remote Function menu. On your private network, check Access Authen. Settings, select the PC Remote connection over a Wi-Fi access point, then join the Mac’s network and use Pairing. See the earlier α7R V section of the Capture One guide for your exact screen.</p></details><a target="_blank" rel="noopener" href="'+sonyWifiURL+'">Capture One pairing guide ↗</a><a target="_blank" rel="noopener" href="'+sonyURL+'contents/'+sonyLinks[181]+'">Sony remote shooting guide ↗</a>';
+</script><script>const gfxData=[
+ {
+  "name": "IMAGE QUALITY SETTING",
+  "tab": [
+   [
+    "IMAGE QUALITY SETTING 1",
+    [
+     "IMAGE SIZE",
+     "IMAGE QUALITY",
+     "RAW RECORDING",
+     "SELECT JPEG/HEIF",
+     "FILM SIMULATION",
+     "MONOCHROMATIC COLOR",
+     "GRAIN EFFECT",
+     "COLOR CHROME EFFECT"
+    ]
+   ],
+   [
+    "IMAGE QUALITY SETTING 2",
+    [
+     "COLOR CHROME FX BLUE",
+     "SMOOTH SKIN EFFECT",
+     "DYNAMIC RANGE",
+     "D RANGE PRIORITY",
+     "WHITE BALANCE",
+     "TONE CURVE",
+     "COLOR",
+     "SHARPNESS"
+    ]
+   ],
+   [
+    "IMAGE QUALITY SETTING 3",
+    [
+     "HIGH ISO NR",
+     "CLARITY",
+     "LONG EXPOSURE NR",
+     "LENS MODULATION OPTIMIZER",
+     "COLOR SPACE",
+     "PIXEL MAPPING",
+     "EDIT/SAVE CUSTOM SETTING",
+     "AUTO UPDATE CUSTOM SETTING"
+    ]
+   ],
+   [
+    "IMAGE QUALITY SETTING 4",
+    [
+     "MOUNT ADAPTOR SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/image_quality_setting/"
+ },
+ {
+  "name": "AF/MF SETTING",
+  "tab": [
+   [
+    "AF/MF SETTING 1",
+    [
+     "FOCUS AREA",
+     "AF MODE",
+     "ZONE CUSTOM SETTING",
+     "AF MODE ALL SETTING",
+     "AF-C CUSTOM SETTINGS",
+     "STORE AF MODE BY ORIENTATION",
+     "AF POINT DISPLAY",
+     "WRAP FOCUS POINT"
+    ]
+   ],
+   [
+    "AF/MF SETTING 2",
+    [
+     "NUMBER OF FOCUS POINTS",
+     "PRE-AF",
+     "AF ILLUMINATOR",
+     "FACE/EYE DETECTION SETTING",
+     "SUBJECT DETECTION SETTING",
+     "AF+MF",
+     "MF ASSIST",
+     "INTERLOCK MF ASSIST & FOCUS RING"
+    ]
+   ],
+   [
+    "AF/MF SETTING 3",
+    [
+     "FOCUS CHECK",
+     "INTERLOCK SPOT AE & FOCUS AREA",
+     "INSTANT AF SETTING",
+     "DEPTH-OF-FIELD SCALE",
+     "RELEASE/FOCUS PRIORITY",
+     "AF RANGE LIMITER",
+     "TOUCH SCREEN MODE"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/af_mf_setting/"
+ },
+ {
+  "name": "SHOOTING SETTING",
+  "tab": [
+   [
+    "SHOOTING SETTING 1",
+    [
+     "SELF-TIMER",
+     "SAVE SELF-TIMER SETTING",
+     "SELF-TIMER LAMP",
+     "INTERVAL TIMER SHOOTING",
+     "INTERVAL TIMER SHOOTING EXPOSURE SMOOTHING",
+     "INTERVAL PRIORITY MODE",
+     "AE BKT SETTING",
+     "FILM SIMULATION BKT"
+    ]
+   ],
+   [
+    "SHOOTING SETTING 2",
+    [
+     "FOCUS BKT SETTING",
+     "PHOTOMETRY",
+     "SHUTTER TYPE",
+     "FLICKER REDUCTION",
+     "FLICKERLESS S.S. SETTING",
+     "ISO",
+     "IS MODE",
+     "35mm FORMAT MODE"
+    ]
+   ],
+   [
+    "SHOOTING SETTING 3",
+    [
+     "COOLING FAN SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/shooting_setting/"
+ },
+ {
+  "name": "FLASH SETTING",
+  "tab": [
+   [
+    "FLASH SETTING 1",
+    [
+     "FLASH FUNCTION SETTING",
+     "RED EYE REMOVAL",
+     "TTL-LOCK MODE",
+     "LED LIGHT SETTING",
+     "COMMANDER SETTING",
+     "CH SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/flash_setting/"
+ },
+ {
+  "name": "MOVIE SETTING",
+  "tab": [
+   [
+    "MOVIE SETTING 1",
+    [
+     "MOVIE SETTING LIST",
+     "IMAGE FORMAT",
+     "MOVIE MODE",
+     "HIGH SPEED REC",
+     "SELF-TIMER",
+     "MEDIA REC SETTING",
+     "HDMI OUTPUT SETTING",
+     "FIX MOVIE CROP MAGNIFICATION"
+    ]
+   ],
+   [
+    "MOVIE SETTING 2",
+    [
+     "F-Log/HLG RECORDING",
+     "DATA LEVEL SETTING",
+     "PHOTOMETRY",
+     "FLICKERLESS S.S. SETTING",
+     "IS MODE",
+     "IS MODE BOOST",
+     "ISO",
+     "ZEBRA SETTING"
+    ]
+   ],
+   [
+    "MOVIE SETTING 3",
+    [
+     "ZEBRA LEVEL",
+     "WAVEFORM/VECTORSCOPE",
+     "MOVIE OPTIMIZED CONTROL oL",
+     "MOVIE OPTIMIZED CONTROL",
+     "TALLY LIGHT",
+     "COOLING FAN SETTING",
+     "EDIT/SAVE CUSTOM SETTING",
+     "AUTO UPDATE CUSTOM SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/movie_setting/"
+ },
+ {
+  "name": "IMAGE QUALITY SETTING",
+  "tab": [
+   [
+    "IMAGE QUALITY SETTING 1",
+    [
+     "FILM SIMULATION",
+     "MONOCHROMATIC COLOR",
+     "DYNAMIC RANGE",
+     "WHITE BALANCE",
+     "TONE CURVE",
+     "COLOR",
+     "SHARPNESS",
+     "HIGH ISO NR"
+    ]
+   ],
+   [
+    "IMAGE QUALITY SETTING 2",
+    [
+     "INTERFRAME NR",
+     "PIXEL MAPPING",
+     "F-Log2 D RANGE PRIORITY",
+     "PERIPHERAL LIGHT CORRECTION",
+     "MOUNT ADAPTOR SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/image_quality_setting_movie/"
+ },
+ {
+  "name": "AF/MF SETTING",
+  "tab": [
+   [
+    "AF/MF SETTING 1",
+    [
+     "FOCUS AREA",
+     "AF MODE",
+     "AF-C CUSTOM SETTING",
+     "WRAP FOCUS POINT",
+     "AF ILLUMINATOR",
+     "FACE/EYE DETECTION SETTING",
+     "SUBJECT DETECTION SETTING",
+     "AF+MF"
+    ]
+   ],
+   [
+    "AF/MF SETTING 2",
+    [
+     "MF ASSIST",
+     "INTERLOCK MF ASSIST & FOCUS RING",
+     "FOCUS CHECK",
+     "INSTANT AF SETTING",
+     "DEPTH-OF-FIELD SCALE",
+     "AF RANGE LIMITER",
+     "TOUCH SCREEN MODE",
+     "FOCUS CHECK LOCK"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/af_mf_setting_movie/"
+ },
+ {
+  "name": "AUDIO SETTING",
+  "tab": [
+   [
+    "AUDIO SETTING 1",
+    [
+     "INTERNAL MIC LEVEL ADJUSTMENT",
+     "EXTERNAL MIC LEVEL ADJUSTMENT",
+     "MIC JACK SETTING",
+     "MIC LEVEL LIMITER",
+     "WIND FILTER",
+     "LOW CUT FILTER",
+     "HEADPHONES VOLUME",
+     "MIC/REMOTE RELEASE"
+    ]
+   ],
+   [
+    "AUDIO SETTING 2",
+    [
+     "XLR MIC ADAPTER SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/audio_setting/"
+ },
+ {
+  "name": "TIME CODE SETTING",
+  "tab": [
+   [
+    "TIME CODE SETTING 1",
+    [
+     "TIME CODE DISPLAY",
+     "START TIME SETTING",
+     "COUNT UP SETTING",
+     "DROP FRAME",
+     "HDMI TIME CODE OUTPUT",
+     "TIME CODE SYNC. SETTING"
+    ]
+   ]
+  ],
+  "url": "menu_shooting/time_code_setting/"
+ },
+ {
+  "name": "PLAY BACK MENU",
+  "tab": [
+   [
+    "PLAY BACK MENU 1",
+    [
+     "SWITCH SLOT",
+     "RAW CONVERSION",
+     "HEIF TO JPEG/TIFF CONVERSION",
+     "ERASE",
+     "SIMULTANEOUS DELETE",
+     "CROP",
+     "RESIZE",
+     "PROTECT"
+    ]
+   ],
+   [
+    "PLAY BACK MENU 2",
+    [
+     "IMAGE ROTATE",
+     "VOICE MEMO SETTING",
+     "RATING",
+     "COPY",
+     "TRANSFER IMAGE TO SMARTPHONE",
+     "DESQUEEZE DISP. IN PLAYBACK",
+     "PHOTOBOOK ASSIST",
+     "PRINT ORDER (DPOF)"
+    ]
+   ],
+   [
+    "PLAY BACK MENU 3",
+    [
+     "DISP ASPECT"
+    ]
+   ]
+  ],
+  "url": "playback/menu_playback/"
+ },
+ {
+  "name": "USER SETTING",
+  "tab": [
+   [
+    "USER SETTING 1",
+    [
+     "FORMAT",
+     "AREA SETTING",
+     "DATE/TIME",
+     "TIME DIFFERENCE",
+     "LANGUAGE",
+     "MY MENU SETTING (stills)",
+     "MY MENU SETTING (movie)",
+     "SENSOR CLEANING"
+    ]
+   ],
+   [
+    "USER SETTING 2",
+    [
+     "BATTERY AGE",
+     "FIRMWARE UPDATE",
+     "RESET",
+     "REGULATORY"
+    ]
+   ]
+  ],
+  "url": "menu_setup/user_setting/"
+ },
+ {
+  "name": "SOUND SETTING",
+  "tab": [
+   [
+    "SOUND SETTING 1",
+    [
+     "AF BEEP VOL.",
+     "SELF-TIMER BEEP VOL.",
+     "OPERATION VOL.",
+     "REC START/STOP VOLUME",
+     "ELECTRONIC SHUTTER VOLUME (MS/EF)",
+     "ELECTRONIC SHUTTER SOUND (MS/EF)",
+     "ELECTRONIC SHUTTER VOLUME (ES)",
+     "ELECTRONIC SHUTTER SOUND (ES)"
+    ]
+   ],
+   [
+    "SOUND SETTING 2",
+    [
+     "PLAYBACK VOLUME",
+     "4ch AUDIO PLAYBACK"
+    ]
+   ]
+  ],
+  "url": "menu_setup/sound_set-up/"
+ },
+ {
+  "name": "SCREEN SETTING",
+  "tab": [
+   [
+    "SCREEN SETTING 1",
+    [
+     "VIEW MODE SETTING",
+     "EVF BRIGHTNESS",
+     "EVF COLOR",
+     "EVF COLOR ADJUSTMENT",
+     "LCD BRIGHTNESS",
+     "LCD COLOR",
+     "LCD COLOR ADJUSTMENT",
+     "IMAGE DISP."
+    ]
+   ],
+   [
+    "SCREEN SETTING 2",
+    [
+     "AUTOROTATE DISPLAYS",
+     "PREVIEW EXP./WB IN MANUAL MODE",
+     "NATURAL LIVE VIEW",
+     "F-Log VIEW ASSIST",
+     "ELECTRONIC LEVEL SETTING",
+     "FRAMING GUIDELINE",
+     "AUTOROTATE PB",
+     "PLAYBACK MAGNIFICATION"
+    ]
+   ],
+   [
+    "SCREEN SETTING 3",
+    [
+     "FOCUS SCALE UNITS",
+     "APERTURE UNIT FOR CINEMA LENS",
+     "DUAL DISPLAY SETTING",
+     "EVF FULL SCREEN MAGNIFICATION",
+     "DISP. CUSTOM SETTING",
+     "LARGE INDICATORS MODE(EVF)",
+     "LARGE INDICATORS MODE(LCD)",
+     "LARGE INDICATORS DISP. SETTING"
+    ]
+   ],
+   [
+    "SCREEN SETTING 4",
+    [
+     "INFORMATION CONTRAST ADJ.",
+     "LOCATION INFO",
+     "SUB MONITOR SETTING",
+     "SUB MONITOR BACKGROUND COLOR",
+     "Q MENU BACKGROUND (stills)",
+     "Q MENU BACKGROUND (movie)"
+    ]
+   ]
+  ],
+  "url": "menu_setup/screen_set-up/"
+ },
+ {
+  "name": "BUTTON/DIAL SETTING",
+  "tab": [
+   [
+    "BUTTON/DIAL SETTING 1",
+    [
+     "FOCUS LEVER SETTING",
+     "EDIT/SAVE QUICK MENU (stills)",
+     "EDIT/SAVE QUICK MENU (movie)",
+     "FUNCTION (Fn) SETTING",
+     "COMMAND DIAL SETTING",
+     "S.S. OPERATION",
+     "COMMAND DIAL DIRECTION",
+     "SHUTTER AF"
+    ]
+   ],
+   [
+    "BUTTON/DIAL SETTING 2",
+    [
+     "SHUTTER AE",
+     "SHOOT WITHOUT LENS",
+     "SHOOT WITHOUT CARD",
+     "FOCUS RING",
+     "FOCUS RING OPERATION",
+     "AE/AF-LOCK MODE",
+     "AWB-LOCK MODE",
+     "EXPO. COMP. BUTTON SETTING"
+    ]
+   ],
+   [
+    "BUTTON/DIAL SETTING 3",
+    [
+     "Playback Fn1 BUTTON SETTING",
+     "TOUCH SCREEN SETTING",
+     "LOCK"
+    ]
+   ]
+  ],
+  "url": "menu_setup/button-dial_setting/"
+ },
+ {
+  "name": "POWER MANAGEMENT",
+  "tab": [
+   [
+    "POWER MANAGEMENT 1",
+    [
+     "AUTO POWER OFF",
+     "PERFORMANCE",
+     "SHOOTING STAND BY MODE",
+     "AUTO POWER SAVE",
+     "AUTO POWER OFF TEMP."
+    ]
+   ]
+  ],
+  "url": "menu_setup/power_management/"
+ },
+ {
+  "name": "SAVE DATA SETTING",
+  "tab": [
+   [
+    "SAVE DATA SETTING 1",
+    [
+     "FRAME NO.",
+     "EDIT FILE NAME",
+     "CARD SLOT SETTING",
+     "SELECT SLOT (SEQUENTIAL)",
+     "SELECT FOLDER",
+     "COPYRIGHT INFO",
+     "DEFAULT CAPTION",
+     "IPTC"
+    ]
+   ],
+   [
+    "SAVE DATA SETTING 2",
+    [
+     "GEOTAGGING"
+    ]
+   ]
+  ],
+  "url": "menu_setup/save_data_set-up/"
+ },
+ {
+  "name": "NETWORK/USB SETTING",
+  "tab": [
+   [
+    "NETWORK/USB SETTING 1",
+    [
+     "CREATE/EDIT CONNECTION SETTING",
+     "SELECT CONNECTION SETTING",
+     "AIRPLANE MODE",
+     "Bluetooth/SMARTPHONE SETTING",
+     "Frame.io Camera to Cloud",
+     "FTP OPTIONAL SETTING",
+     "USB POWER SUPPLY/COMM SETTING",
+     "INFORMATION"
+    ]
+   ],
+   [
+    "NETWORK/USB SETTING 2",
+    [
+     "RESET NETWORK/USB SETTING"
+    ]
+   ]
+  ],
+  "url": "connections/network_usb_menu/"
+ }
+];
+const gfxURL='https://app.fujifilm-dsc.com/en/manual/gfx100ii/';
+const gfxWifiURL='https://support.captureone.com/hc/en-us/articles/10873615954461-FUJIFILM-wireless-tethering-guide';
+const gfxChecks=[
+ ['Mac','Open your Capture One session','Join the shoot network, disconnect USB and check the session capture folder.'],
+ ['GFX100 II','MENU/OK → Network/USB Setting','Choose CREATE/EDIT CONNECTION SETTING → CREATE USING WIZARD → TETHERED SHOOTING.'],
+ ['GFX100 II','CREATE NEW → MENU/OK','Select WIRELESS LAN, then CREATE NEW for the communication profile.'],
+ ['GFX100 II','Join the shoot network','ACCESS POINT SETTING → MANUAL SETUP. Select the Mac’s network and enter its password on the camera.'],
+ ['GFX100 II','IP ADDRESS SETTING → AUTO','On a network that assigns addresses automatically, choose AUTO. Select NEXT and name the communication profile.'],
+ ['GFX100 II','Save and select the connection','Press MENU/OK to save. Choose CREATE NEW, name the connection profile, then SELECT.'],
+ ['Capture One','Choose the GFX100 II in the Camera tool','Shoot a test frame. Check that the full RAF arrives in the intended folder before starting the shoot.']
+];
+const gfxNotes='<div class="cap">Capture One Pro · Mac</div><h2>Reconnect on set</h2><p>Open Network/USB Setting → SELECT CONNECTION SETTING. Choose the saved tethering profile for this network.</p><h2>USB fallback</h2><p>Choose USB POWER SUPPLY/COMM SETTING → AUTO. Under SELECT CONNECTION SETTING choose 3: USB TETHER SHOOTING AUTO. Connect a data cable.</p><details><summary>What if the cable disconnects?</summary><p>AUTO returns to card recording. FIXED keeps the camera in tether mode and can leave new shots unsaved. Check the destination with a test shot.</p></details><a target="_blank" rel="noopener" href="'+gfxURL+'connections/tethere/">GFX100 II connection guide ↗</a><a target="_blank" rel="noopener" href="'+gfxWifiURL+'">Capture One guide ↗</a>';
+const gfx={name:'Fujifilm GFX100',mark:'II',manual:'gfx100ii',fuji:true,wireless:true,usb:'Set up USB tethering',tasks:[
+ ['SHUTTER TYPE','Silent shooting','quiet mute silent electronic shutter sound noise wedding','ELECTRONIC SHUTTER|Setup → Sound Setting → Electronic Shutter Volume (ES) → Mute','Mute AF Beep Vol. separately if needed. For ordinary flash photography use the mechanical shutter.',0],
+ ['SHUTTER TYPE','Use the mechanical shutter','mechanical shutter studio strobes flash sync wont fire disable silent','MECHANICAL SHUTTER','',0],
+ ['PREVIEW EXP./WB IN MANUAL MODE','Disable exposure simulation','studio flash strobes black viewfinder screen dark live view preview','PREVIEW WB','In manual exposure this keeps the white balance preview. Choose OFF to disable both previews.',0],
+ ['PREVIEW EXP./WB IN MANUAL MODE','Preview the final exposure','exposure simulation preview turn on enable','PREVIEW EXP./WB','',0],
+ ['SHUTTER AF','Back-button focus','bbf back button autofocus separate stop half press focusing af on','AF-S → OFF|AF-C → OFF|Focus using AF-ON','If the button has been reassigned, check Button/Dial Setting → Function (Fn) Setting.',0],
+ ['FACE/EYE DETECTION SETTING','Eye AF for people','portrait human face model eye focus tracking','FACE DETECTION ON → EYE AUTO','Face detection switches off subject detection.'],
+ ['SUBJECT DETECTION SETTING','Animal eye AF','wildlife animals birds dog cat pets recognition tracking','SUBJECT DETECTION ON → ANIMAL or BIRD','Use ANIMAL for cats and dogs. Use BIRD for birds and insects.'],
+ ['SUBJECT DETECTION SETTING','Track vehicles','cars trains planes motorsport tracking','SUBJECT DETECTION ON → Choose the vehicle type'],
+ ['MF ASSIST','Show focus peaking','manual focus peaking color edges','FOCUS PEAK HIGHLIGHT → Choose a color and strength','Switch the focus selector to M.'],
+ ['SELECT CONNECTION SETTING','Set up USB tethering','usb capture one tether cable mac computer laptop wired session','3: USB TETHER SHOOTING AUTO|Connect the USB data cable → Select the camera in Capture One','AUTO returns to card shooting when disconnected. FIXED stays tethered and can leave new frames unsaved.',null,'USB POWER SUPPLY/COMM SETTING → AUTO'],
+ ['CREATE/EDIT CONNECTION SETTING',wirelessTitle,'wireless wi fi wifi tethering c1 capture one pairing computer','CREATE USING WIZARD'],
+ ['CARD SLOT SETTING','Back up to both cards','dual cards two slots backup mirror redundant duplicate simultaneous sd cfexpress','BACKUP','Insert both cards and check the test frame on each.',0],
+ ['CARD SLOT SETTING','RAW + JPEG on separate cards','split raw raf jpg jpeg cards different separate cfexpress sd slots','SEPARATE|Image Quality Setting → SELECT JPEG/HEIF → JPEG|IMAGE QUALITY → FINE+RAW','Slot 1 receives RAW and slot 2 receives JPEG.',0],
+ ['CARD SLOT SETTING','Switch cards when full','overflow auto switch card full sequential','SEQUENTIAL|SELECT SLOT (SEQUENTIAL) → Choose the first card','',0],
+ ['IMAGE QUALITY','Shoot RAW only','raf raw only no jpeg','RAW','',0],
+ ['IMAGE QUALITY','RAW + JPEG on one card','raw raf jpg jpeg together same card','FINE+RAW','Use SEQUENTIAL for one destination.',0,'SELECT JPEG/HEIF → JPEG'],
+ ['RAW RECORDING','Shoot 16-bit RAW','16bit 16 bit depth raw raf full quality','OUTPUT DEPTH(bit) → 16bit','Set IMAGE QUALITY to a RAW option. Use Still Image or Pixel Shift Multi Shot drive mode.',0],
+ ['RAW RECORDING','Lossless compressed RAW','lossless compression smaller files raf compressed','RECORDING TYPE → LOSSLESS','',0],
+ ['FILM SIMULATION','Use Classic Chrome','film simulation recipe classic chrome','CLASSIC CHROME'],
+ ['FILM SIMULATION','Shoot monochrome','black white acros monochrome bw','ACROS → Choose a filter option'],
+ ['35mm FORMAT MODE','Use a 35mm crop','full frame 35 mm crop adapted lens','ON','Set this to OFF to return to the full sensor area.',0],
+ ['PIXEL SHIFT MULTI SHOT','Pixel Shift Multi Shooting','pixelshift pixel shift high resolution 400mp architecture still life tripod','HIGH RESOLUTION + ACCURATE COLOR|Choose INTERVAL → Release shutter|Combine the RAW files with FUJIFILM Pixel Shift Combiner','Use a locked tripod and a static subject. Allow flash recycling time if using strobes.',0],
+ ['FOCUS BKT SETTING','Capture a focus stack','focus bracketing stack macro product depth','MANUAL → Set frames, step and interval|DRIVE → FOCUS BKT|Focus on the nearest detail and shoot','Combine the files in stacking software.',0],
+ ['AE BKT SETTING','Bracket exposures','aeb hdr architecture real estate exposure bracketing','Set frame count, EV spacing and sequence|DRIVE → AE BKT → Shoot','',0],
+ ['INTERVAL TIMER SHOOTING','Shoot at intervals','timelapse time lapse intervalometer repeat','Choose interval and frame count → MENU/OK|Choose a start time → MENU/OK','',0],
+ ['FLICKERLESS S.S. SETTING','Reduce LED banding','flicker banding bars led lighting stripes','ON → Fine-tune shutter speed','Use S or M and inspect a test frame.'],
+ ['AUTO POWER OFF','Keep the camera awake','sleep disable timeout auto power off turn off sleeping','OFF','Monitor battery level during long sessions.'],
+ ['IMAGE DISP.','Stop automatic image review','auto review after shot preview playback disable','OFF','',0],
+ ['AF BEEP VOL.','Mute the focus beep','af beep beeping noise sound mute','Mute'],
+ ['SHOOT WITHOUT CARD','Prevent shooting without a card','empty slot no card disable stop firing','OFF','',0],
+ ['SHOOT WITHOUT CARD','Shoot without a card','enable allow no card','ON','Verify the file reaches your computer.',0],
+ ['EDIT FILE NAME','Change the filename prefix','file naming rename prefix custom','Choose the color space → Edit the prefix','',0],
+ ['ZEBRA SETTING','Show zebras','stripes overexposure highlight clipping','ZEBRA RIGHT or ZEBRA LEFT|ZEBRA LEVEL → Set the threshold','',1],
+ ['EXTERNAL MIC LEVEL ADJUSTMENT','Set microphone gain','audio external mic level volume manual sound','MANUAL → Adjust recording level','For the built-in microphone use INTERNAL MIC LEVEL ADJUSTMENT.',1],
+ ['MOVIE MODE','Choose movie resolution','resolution frame rate video 8k 4k fps','Choose frame size and recording frame rate','',1],
+ ['HIGH SPEED REC','Record slow motion','slowmo high frame rate slow motion','Choose recording and playback rates','Use a capture rate higher than the playback rate.',1],
+ ['F-Log/HLG RECORDING','Record in F-Log2','flog f log 2 flog2 flat gamma color grading','Choose FLog2 for the card and HDMI outputs','For a monitoring preview check Setup → Screen Setting → F-Log View Assist.',1]
+]};
+function gfxMenus(m){
+ const arr=(m?[4,5,6,7,8]:[0,1,2,3]).map(i=>({...gfxData[i],badge:({0:'IQ',1:'AF',2:icon(0),3:'ϟ',4:icon(7),5:'IQ',6:'AF',7:'♪',8:'TC'})[i]}));
+ if(!m)arr.push({name:'DRIVE',badge:'D',url:'taking_photo/pixel-shift/',tab:[['DRIVE button',['PIXEL SHIFT MULTI SHOT']]]});
+ arr.push({...gfxData[9],badge:icon(2)},{name:'SET UP',badge:icon(4),tab:gfxData.slice(10,16).flatMap(g=>g.tab)}, {...gfxData[16],badge:icon(3)});
+ return arr;
+}
+function gfxGuide(r){
+ if(r.title===gfx.usb)return gfxURL+'connections/tethere/';
+ const src=menus[r.idx];
+ return gfxURL+(src.url||gfxData.slice(10,16).find(g=>g.tab.some(t=>t[0]===r.tab))?.url||'introduction/menu_list/');
+}
+</script><script>const wirelessURL='https://support.captureone.com/hc/en-us/articles/4409338902417-Canon-wireless-tethering-setup-guide';
+const canonChecks=[
+ ['Mac','Open your Capture One session','Join the shoot network. Open the Camera tool and check the capture folder. Quit EOS Utility and unplug the USB tether cable.'],
+ ['R5 Mark II','MENU → Communication functions 2','On the Network function page, select Connect to EOS Utility. If asked to enable the network, choose OK.'],
+ ['R5 Mark II','Add a device to connect to','Under Comm settings, choose New settings → OK. Set LAN type to Wi-Fi.'],
+ ['R5 Mark II','Select the shoot network','Choose the same network as the Mac and enter its password on the camera.'],
+ ['R5 Mark II','IP address setting → Auto setting','Set TCP/IPv6 to Disable on the camera. Confirm with OK.'],
+ ['R5 Mark II','Start pairing devices → OK','When the camera asks you to start EOS Utility, leave the app closed. Wait for the Mac’s name to appear on the camera, then select it and press OK.'],
+ ['Capture One','Check the Camera tool','Confirm the EOS R5 Mark II appears. Shoot a test frame and verify it reaches the intended session folder. Check that the full-resolution file finishes transferring.']
+];
+const canonNotes=$('pairNotes').innerHTML;
+let checks=canonChecks,checkKey='';
+const checkedByCamera={};
+function loadPairing(){
+ if(!model.wireless)return;
+ const key=model.manual;
+ if(checkKey===key)return;
+ if(checkKey)checkedByCamera[checkKey]=Array.from(document.querySelectorAll('#checklist input'),c=>c.checked);
+ checkKey=key;
+ checks=model.fuji?gfxChecks:model.sony?sonyChecks:canonChecks;
+ $('pairTitle').textContent=model.fuji?'Pair the GFX100 II':model.sony?'Pair the α7R V':'Pair the R5 Mark II';
+ $('pairNotes').innerHTML=model.fuji?gfxNotes:model.sony?sonyNotes:canonNotes;
+ $('count').max=checks.length;
+ $('checklist').innerHTML=checks.map(([device,title,detail],i)=>'<label class="check"><input type="checkbox" aria-label="Complete step '+(i+1)+'"><span><small>0'+(i+1)+' / '+device+'</small><b>'+title+'</b>'+detail+'</span></label>').join('');
+document.querySelectorAll('#checklist input').forEach((c,i)=>c.checked=!!checkedByCamera[key]?.[i]);
+ progress();
+}
+function progress(){
+ const n=document.querySelectorAll('#checklist input:checked').length;
+ $('done').textContent=n+' / '+checks.length+' checked';
+ $('count').value=n;
+}
+$('checklist').onchange=progress;
+$('restart').onclick=()=>{document.querySelectorAll('#checklist input').forEach(c=>c.checked=false);progress()};
+progress();
+function setView(wifi,focus=false){
+ wifi=!!(wifi&&model.wireless);
+ $('wireless').hidden=!wifi;
+ $('index').hidden=wifi;
+ $('finder').hidden=wifi;
+ $('chips').hidden=wifi;
+ $('wirelessTab').setAttribute('aria-pressed',wifi);
+ $('indexTab').setAttribute('aria-pressed',!wifi);
+ if(focus&&$('views').getBoundingClientRect().top<0)$('views').scrollIntoView();
+}
+</script><script>const models={r5:baseModels.r5,r5ii,r6ii:baseModels.r6ii,sony,gfx};
+const canonNames=names.slice();
+function selectCamera(key){
+ const previous=current;
+ model=models[key]||models.r5;
+ $('camera').src=model.sony?sonyArt:canonArt;
+ document.body.classList.toggle("gfx",!!model.fuji);
+ menus=model.menus;
+ names.splice(0,names.length,...(model.sony?sonyIndex.map(t=>t.name):canonNames));
+ if(model.controls)names.splice(5,0,...(names.length===7?['Control customization']:[]));
+ else if(!model.sony&&names.length===8)names.splice(5,1);
+ $('views').hidden=!model.wireless;
+ setView(false);loadPairing();
+ 
+ if(!model.sony&&!model.fuji)names[3]=model.network;
+ base=model.fuji?gfxURL:model.sony?sonyURL+'contents/':'https://cam.start.canon/en/'+model.manual+'/manual/html/';
+ $('modelName').textContent=model.name;
+ $('mark').textContent=model.mark;
+ $('manual').href=model.fuji?gfxURL:model.sony?sonyURL+'index.html':base+'index.html';
+ $('manual').textContent=model.fuji?'Fujifilm Owner’s Manual ↗':model.sony?'Sony Help Guide ↗':'Advanced User Guide ↗';
+ $('guide').textContent=model.fuji?'Fuji guide ↗':model.sony?'Sony guide ↗':'Canon guide ↗';
+ $('exposureModes').textContent=model.fuji?'GFX100 II · P, A, S, M.':model.sony?'ILCE-7RM5 · P, A, S, M. Movie includes S&Q settings.':'Creative shooting modes (P, Tv, Av, M).';
+ document.title='Menu Index • '+model.name+' '+model.mark;
+ $('bodyName').textContent=model.name+' '+model.mark+(model.firmware?' · Firmware '+model.firmware:'');
+ init(movie,previous);
+}
+$('model').innerHTML=Object.entries(models).map(([key,c])=>'<option value="'+key+'">'+c.name+' '+c.mark+'</option>').join('');
+$('model').onchange=e=>selectCamera(e.target.value);
+$('model').value='r5ii';
+selectCamera('r5ii');
+</script></html>
